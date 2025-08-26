@@ -11,7 +11,7 @@ body{
     padding: 20px;
 }
 
-.contenedor-secciones {
+.secciones {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -139,26 +139,40 @@ h2 {
 
 .boton-categorias {
     display: inline-block;
-    font-size: 20px;
+    font-size: 16px;
     background-color: #03001a;
+    box-shadow: 0 0 20px #464646b3;
     color: #ffffff;
     border: none;
     padding: 5px 10px;
     margin: 2px 15px 15px 15px;
     border-radius: 4px;
     cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.boton-categorias:hover{
+    transform: scale(1.1);
+    transition: all 0.3s ease;
 }
 
 .categoria {
     font-size: 16px;
     background-color: #03001a;
+    box-shadow: 0 0 10px #004603;
     color: #00ff00;
     border: 1px solid #ffffff00;
     padding: 0 10px;
     margin: 2px auto 8px auto;
     border-radius: 4px;
     cursor: pointer;
-    transition: transform 0.2s ease;
+    transition: all 0.3s ease;
+}
+
+.categoria:hover{
+    transform: scale(1.1);
+    transition: all 0.3s ease;
 }
 
 .categorias {

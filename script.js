@@ -268,7 +268,7 @@ function modificartodos(sectionId) {
     }
 }
 
-function mostrarAlertaGuardar(section, alertaId, textoalertaId) {
+function mostrarAlertaGuardar(alertaId, textoalertaId) {
     const alerta = document.getElementById(alertaId);
     const texto = document.getElementById(textoalertaId);
 
@@ -276,7 +276,6 @@ function mostrarAlertaGuardar(section, alertaId, textoalertaId) {
     void alerta.offsetWidth; 
     alerta.classList.add('mostrar');
     
-    texto.textContent = `Cambios Guardados en ${section}`;
     texto.style.display = 'inline-block';
     texto.style.color = '#00ff15fa';
     texto.style.margin = '18px 10px 20px auto';
@@ -354,7 +353,7 @@ function guardar(sectionId, alertaId, textoAlertaId) {
     section.querySelector('.boton-modificar').style.backgroundColor = '#000011';
     section.querySelector('.boton-modificar').style.boxShadow = '0 0 10px #464646b3';
 
-    mostrarAlertaGuardar(sectionId , alertaId, textoAlertaId);
+    mostrarAlertaGuardar(alertaId, textoAlertaId);
 }
 
 function menucategorias(categoriaid) {
@@ -395,9 +394,11 @@ function modcategoria(categoriaid, botonId, estadoid) {
         categoria.style.display = 'none';
         estado.textContent = 'X';
         boton.style.color = '#ff0000ff';
+        boton.style.boxShadow = '0 0 10px #460000ff';
     } else {
         categoria.style.display = 'block';
         estado.textContent = '✔';
         boton.style.color = '#00ff15ff';
+        boton.style.boxShadow = '0 0 10px #004603';
     }
 }
