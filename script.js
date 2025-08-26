@@ -1,7 +1,8 @@
 function contieneLetras(inputid) {
     const texto = inputid.value;
-    const regexLetras = /[a-zA-ZáéíóúÁÉÍÓÚñÑ]/;
-    return regexLetras.test(texto);
+    // Busca letras o cualquier carácter que no sea: números, espacios, coma, punto, dos puntos
+    const regex = /[^\d\s,.:]/;
+    return regex.test(texto);
 }
 
 function contieneNumeros(inputid) {
@@ -11,7 +12,7 @@ function contieneNumeros(inputid) {
     
 }
 
-function manejarenter(event, inputId, labelId, diferenciaId, sectionId) {
+function manejarenter(event, inputId, labelId, diferenciaId, sectionId, alertavacioId) {
     if (event.key == 'Enter') {
         const section = document.getElementById(sectionId);
         const input = document.getElementById(inputId);
@@ -20,10 +21,10 @@ function manejarenter(event, inputId, labelId, diferenciaId, sectionId) {
 
 
         if (valor === ''){
-            alert("espacio vacio")
+            mostrarAlertaVacio(alertavacioId)
         }
         if (contieneLetras(input)) { // Pasar el objeto input, no el valor
-            mostrarAlertaPersonalizada(sectionId, 'alerta-letras', 'texto-alerta-letras');
+            mostrarAlertaLetras('alerta-letras');
             input.value = '';
         } else if (contieneNumeros(input)) { // Pasar el objeto input, no el valor
             
@@ -267,7 +268,7 @@ function modificartodos(sectionId) {
     }
 }
 
-function mostrarAlertaPersonalizada(section, alertaId, textoalertaId) {
+function mostrarAlertaGuardar(section, alertaId, textoalertaId) {
     const alerta = document.getElementById(alertaId);
     const texto = document.getElementById(textoalertaId);
 
@@ -290,6 +291,28 @@ function mostrarAlertaPersonalizada(section, alertaId, textoalertaId) {
     }, 5000);
 }
 
+function mostrarAlertaLetras(alertaId){
+    const alerta = document.getElementById(alertaId);
+
+    alerta.style.display = 'flex';
+    void alerta.offsetWidth; 
+    alerta.classList.add('mostrar');
+}
+
+function mostrarAlertaVacio(alertaId){
+    const alerta = document.getElementById(alertaId);
+
+    alerta.style.display = 'flex';
+    void alerta.offsetWidth; 
+    alerta.classList.add('mostrar');
+
+    setTimeout(() => {
+        alerta.classList.remove('mostrar');
+        setTimeout(() => {
+            alerta.classList.remove('mostrar');
+        }, 500);
+    }, 5000);
+}
 
 
 function closeCustomAlert(alertaId) {
@@ -298,7 +321,7 @@ function closeCustomAlert(alertaId) {
     
     setTimeout(() => {
         alerta.style.display = 'none';
-    }, 500); // Esperar a que termine la animación
+    }, 500);
 }
 
 document.getElementById('alerta-letras').addEventListener('click', function(e) {
@@ -331,7 +354,7 @@ function guardar(sectionId, alertaId, textoAlertaId) {
     section.querySelector('.boton-modificar').style.backgroundColor = '#000011';
     section.querySelector('.boton-modificar').style.boxShadow = '0 0 10px #464646b3';
 
-    mostrarAlertaPersonalizada(sectionId , alertaId, textoAlertaId);
+    mostrarAlertaGuardar(sectionId , alertaId, textoAlertaId);
 }
 
 function menucategorias(categoriaid) {

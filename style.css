@@ -291,7 +291,6 @@ input[type="text"] {
     border: 2px solid #ff0000fa;
 }
 
-
 .texto-alerta-letras{
     display: inline-block;
     color: #ff0000fa;
@@ -316,4 +315,54 @@ input[type="text"] {
     background-color: #000000;
     color: #ff0000;
     box-shadow: 0 0 25px 4px #460000;
+}
+
+.alerta-vacio {
+    display: none;
+    position: fixed;
+    top: 2%;    
+    right: 1%;
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+    background-color:  #000011;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 25px #454600;
+    border: 2px solid #ffee00fa;
+    padding: 0 30px;
+
+    opacity: 0;
+    transform: translateX(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.alerta-vacio.mostrar{
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+}
+
+.texto-alerta-vacio{
+    display: inline-block;
+    color: #ffee00fa;
+    margin: 18px 10px 20px auto;
+    font-size: 12px;
+}
+
+.boton-alerta-vacio {
+    position: fixed;
+    top: 6%;    
+    right: 1.5%;
+    background: none;
+    color: #ffee00fa;
+    border: none;
+    padding: 1px 4px;
+    font-size: 10px;
+    border-radius: 40%;
+    
+}
+
+.boton-alerta-vacio:hover{
+    box-shadow: 0 0 5px #ffee00fa;
 }
