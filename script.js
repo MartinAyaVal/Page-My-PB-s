@@ -272,7 +272,7 @@ function mostrarAlertaPersonalizada(section, alertaId, textoalertaId) {
     const texto = document.getElementById(textoalertaId);
 
     alerta.style.display = 'flex';
-    void alerta.offsetWidth; // Forzar el reflow para que la animación funcione
+    void alerta.offsetWidth; 
     alerta.classList.add('mostrar');
     
     texto.textContent = `Cambios Guardados en ${section}`;
@@ -281,14 +281,13 @@ function mostrarAlertaPersonalizada(section, alertaId, textoalertaId) {
     texto.style.margin = '18px 10px 20px auto';
     texto.style.fontSize = '13px';
 
-    // Configurar para que desaparezca después de 5 segundos
+
     setTimeout(() => {
         alerta.classList.remove('mostrar');
-        // Esperar a que termine la animación antes de ocultar completamente
         setTimeout(() => {
-            alerta.style.display = 'none';
-        }, 500); // 500ms = duración de la animación
-    }, 5000); // 5000ms = 5 segundos
+            alerta.classList.remove('mostrar');
+        }, 500);
+    }, 5000);
 }
 
 
