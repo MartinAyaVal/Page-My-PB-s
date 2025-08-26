@@ -173,7 +173,7 @@ function mostrarmenu(sectionId){
 
     const section = document.getElementById(sectionId);
     const labels = section.querySelectorAll('.label-tipo');
-    const botones = section.querySelectorAll('.boton');
+    const botones = section.querySelectorAll('.boton-tipo');
     const modificarBtn = section.querySelector('.boton-modificar');
     const inputs = section.querySelectorAll('input[type="text"]');
     
@@ -311,7 +311,7 @@ document.getElementById('alerta-letras').addEventListener('click', function(e) {
 function guardar(sectionId, alertaId, textoAlertaId) {
     const section = document.getElementById(sectionId);
     const inputs = section.querySelectorAll('input[type="text"]');
-    const botones = section.querySelectorAll('.boton');
+    const botones = section.querySelectorAll('.boton-tipo');
     const labels = section.querySelectorAll('.label-tipo');
 
     botones.forEach(boton => {
