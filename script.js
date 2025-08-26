@@ -43,7 +43,7 @@ function manejarenter(event, inputId, labelId, diferenciaId, sectionId, alertava
             calculardiferencia(valoranterior, valorInput, diferenciaId);
             
             // Limpiar el input
-            input.value = '';
+            input.value = label.textContent
             
             // Mostrar el botón de guardar
             const botonGuardar = section.querySelector('.boton-guardar');
@@ -157,15 +157,20 @@ function calculardiferencia(valoranterior, valornuevo, diferenciaId) {
 }
 
 
-function modificartiempo(inputId, buttonId) {
+function modificartiempo(inputId, labelId, botonId, sectionIs) {
 
     const input = document.getElementById(inputId);
-    const button = document.getElementById(buttonId);
+    const label = document.getElementById(labelId);
 
-    if (input.style.display === 'none'){
+    const estiloInput = window.getComputedStyle(input);
+
+    if (estiloInput.display === 'none'){
         input.style.display = 'inline-block';
+        input.value = label.textContent
+        label.style.display = 'none';
     }
     else{
+        label.style.display = 'inline-block';
         input.style.display = 'none';
     }
 }
@@ -173,7 +178,8 @@ function modificartiempo(inputId, buttonId) {
 function mostrarmenu(sectionId){
 
     const section = document.getElementById(sectionId);
-    const labels = section.querySelectorAll('.label-tipo');
+    const labeltipo = section.querySelectorAll('.label-tipo');
+    const labeltiempo = section.querySelectorAll('.label-tiempo');
     const botones = section.querySelectorAll('.boton-tipo');
     const modificarBtn = section.querySelector('.boton-modificar');
     const inputs = section.querySelectorAll('input[type="text"]');
@@ -189,7 +195,7 @@ function mostrarmenu(sectionId){
     
     if (!botonesVisibles) {
 
-        labels.forEach(label => {
+        labeltipo.forEach(label => {
             label.style.display = 'none';
         });
         
@@ -209,7 +215,11 @@ function mostrarmenu(sectionId){
 
     } else {
 
-        labels.forEach(label => {
+        labeltipo.forEach(label => {
+            label.style.display = 'inline-block';
+        });
+
+        labeltiempo.forEach(label => {
             label.style.display = 'inline-block';
         });
         
@@ -238,6 +248,7 @@ function modificartodos(sectionId) {
 
     const section = document.getElementById(sectionId);
     const inputs = section.querySelectorAll('input[type="text"]');
+    const labels = section.querySelectorAll('.label-tiempo');
     const botonTodos = section.querySelector('.boton-todos');
     
 
@@ -256,12 +267,22 @@ function modificartodos(sectionId) {
             input.style.display = 'none';
         });
 
+        labels.forEach(label => {
+            label.style.display = 'inline-block';
+        });
+
         botonTodos.textContent = 'Todos';
 
     } else {
 
-        inputs.forEach(input => {
+        inputs.forEach((input, index) => {
             input.style.display = 'inline-block';
+            const labelValue = labels[index].textContent;
+            input.value = labelValue;
+        });
+
+        labels.forEach(label => {
+            label.style.display = 'none';
         });
 
         botonTodos.textContent = 'Ocultar';
@@ -333,12 +354,16 @@ function guardar(sectionId, alertaId, textoAlertaId) {
     const section = document.getElementById(sectionId);
     const inputs = section.querySelectorAll('input[type="text"]');
     const botones = section.querySelectorAll('.boton-tipo');
-    const labels = section.querySelectorAll('.label-tipo');
+    const labeltipo = section.querySelectorAll('.label-tipo');
+    const labeltiempo = section.querySelectorAll('.label-tiempo');
 
     botones.forEach(boton => {
         boton.style.display = 'none';
     });
-    labels.forEach(label => {
+    labeltipo.forEach(label => {
+        label.style.display = 'inline-block';
+    });
+    labeltiempo.forEach(label => {
         label.style.display = 'inline-block';
     });
     inputs.forEach(input => {
@@ -352,6 +377,7 @@ function guardar(sectionId, alertaId, textoAlertaId) {
     section.querySelector('.boton-modificar').textContent = 'Modificar tiempo';
     section.querySelector('.boton-modificar').style.backgroundColor = '#000011';
     section.querySelector('.boton-modificar').style.boxShadow = '0 0 10px #464646b3';
+    section.querySelector('.label-tiempo').style.display = 'inline-block';
 
     mostrarAlertaGuardar(alertaId, textoAlertaId);
 }
