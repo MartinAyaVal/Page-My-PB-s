@@ -1,0 +1,1839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Records</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Personal Records</h1>
+
+    <!--Seccione Categorias-->
+    <div class="contenedor-secciones">
+
+        <!--Sección 2x2-->
+        <section id="2x2">
+
+            <h2>2x2</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-2x2-single" for="input2">Single</label>
+            <button class="boton" id="boton-2x2-single" onclick="modificartiempo('mod-single-2x2', 'boton-2x2-single', 'Single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-single-2x2" 
+            onkeypress="manejarenter(event, 'mod-single-2x2', 'single-2x2', 'diferencia-single-2x2', '2x2')">
+            <label class="label-tiempo" id="single-2x2">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-2x2">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-2x2-mo3" for="input2">mo3</label>
+            <button class="boton" id="boton-2x2-mo3" onclick="modificartiempo('mod-mo3-2x2', 'boton-2x2-mo3', 'mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-mo3-2x2" 
+            onkeypress="manejarenter(event, 'mod-mo3-2x2', 'mo3-2x2', 'diferencia-mo3-2x2', '2x2')">
+            <label class="label-tiempo" id="mo3-2x2">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-2x2">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-2x2-ao5" for="input2">ao5</label>
+            <button class="boton" id="boton-2x2-ao5" onclick="modificartiempo('mod-ao5-2x2', 'boton-2x2-ao5', 'ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-ao5-2x2" 
+            onkeypress="manejarenter(event, 'mod-ao5-2x2', 'ao5-2x2', 'diferencia-ao5-2x2', '2x2')">
+            <label class="label-tiempo" id="ao5-2x2">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-2x2">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-2x2-ao12" for="input2">ao12</label>
+            <button class="boton" id="boton-2x2-ao12" onclick="modificartiempo('mod-ao12-2x2', 'boton-2x2-ao12', 'ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-ao12-2x2" 
+            onkeypress="manejarenter(event, 'mod-ao12-2x2', 'ao12-2x2', 'diferencia-ao12-2x2', '2x2')">
+            <label class="label-tiempo" id="ao12-2x2">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-2x2">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-2x2-ao25" for="input2">ao25</label>
+            <button class="boton" id="boton-2x2-ao25" onclick="modificartiempo('mod-ao25-2x2', 'boton-2x2-ao25', 'ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-ao25-2x2" 
+            onkeypress="manejarenter(event, 'mod-ao25-2x2', 'ao25-2x2', 'diferencia-ao25-2x2', '2x2')">
+            <label class="label-tiempo" id="ao25-2x2">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao25-2x2">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-2x2-ao50" for="input2">ao50</label>
+            <button class="boton" id="boton-2x2-ao50" onclick="modificartiempo('mod-ao50-2x2', 'boton-2x2-ao50', 'ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-ao50-2x2" 
+            onkeypress="manejarenter(event, 'mod-ao50-2x2', 'ao50-2x2', 'diferencia-ao50-2x2', '2x2')">
+            <label class="label-tiempo" id="ao50-2x2">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-2x2">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-2x2-ao100" for="input2">ao100</label>
+            <button class="boton" id="boton-2x2-ao100" onclick="modificartiempo('mod-ao100-2x2', 'boton-2x2-ao100', 'ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-ao100-2x2" 
+            onkeypress="manejarenter(event, 'mod-ao100-2x2', 'ao100-2x2', 'diferencia-ao100-2x2', '2x2')">
+            <label class="label-tiempo" id="ao100-2x2">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-2x2">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('2x2')">Todos</button>
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('2x2')">Modificar tiempo</button> 
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('2x2', 'alerta-guardado', 'texto-alerta-guardado')">Guardar</button> 
+            </div>
+
+        </section>
+
+        <!--Sección 3x3-->
+        <section id="3x3">
+
+            <h2>3x3</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3" for="input2">Single</label>
+            <button class="boton" id="boton-3x3-single" onclick="modificartiempo('mod-single-3x3', 'boton-3x3-single', 'Single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-single-3x3" 
+            onkeypress="manejarenter(event, 'mod-single-3x3', 'single-3x3', 'diferencia-single-3x3', '3x3')">
+            <label class="label-tiempo" id="single-3x3">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-3x3">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3" for="input2">mo3</label>
+            <button class="boton" id="boton-3x3-mo3" onclick="modificartiempo('mod-mo3-3x3', 'boton-3x3-mo3', 'mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-mo3-3x3" 
+            onkeypress="manejarenter(event, 'mod-mo3-3x3', 'mo3-3x3', 'diferencia-mo3-3x3', '3x3')">
+            <label class="label-tiempo" id="mo3-3x3">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-3x3">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3" for="input2">ao5</label>
+            <button class="boton" id="boton-3x3-ao5" onclick="modificartiempo('mod-ao5-3x3', 'boton-3x3-ao5', 'ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-ao5-3x3" 
+            onkeypress="manejarenter(event, 'mod-ao5-3x3', 'ao5-3x3', 'diferencia-ao5-3x3', '3x3')">
+            <label class="label-tiempo" id="ao5-3x3">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-3x3">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3" for="input2">ao12</label>
+            <button class="boton" id="boton-3x3-ao12" onclick="modificartiempo('mod-ao12-3x3', 'boton-3x3-ao12', 'ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-ao12-3x3" 
+            onkeypress="manejarenter(event, 'mod-ao12-3x3', 'ao12-3x3', 'diferencia-ao12-3x3', '3x3')">
+            <label class="label-tiempo" id="ao12-3x3">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-3x3">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3" for="input2">ao25</label>
+            <button class="boton" id="boton-3x3-ao25" onclick="modificartiempo('mod-ao25-3x3', 'boton-3x3-ao25', 'ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-ao25-3x3" 
+            onkeypress="manejarenter(event, 'mod-ao25-3x3', 'ao25-3x3', 'diferencia-ao25-3x3', '3x3')">
+            <label class="label-tiempo" id="ao25-3x3">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao25-3x3">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3" for="input2">ao50</label>
+            <button class="boton" id="boton-3x3-ao50" onclick="modificartiempo('mod-ao50-3x3', 'boton-3x3-ao50', 'ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-ao50-3x3" 
+            onkeypress="manejarenter(event, 'mod-ao50-3x3', 'ao50-3x3', 'diferencia-ao50-3x3', '3x3')">
+            <label class="label-tiempo" id="ao50-3x3">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-3x3">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3" for="input2">ao100</label>
+            <button class="boton" id="boton-3x3-ao100" onclick="modificartiempo('mod-ao100-3x3', 'boton-3x3-ao100', 'ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-ao100-3x3" 
+            onkeypress="manejarenter(event, 'mod-ao100-3x3', 'ao100-3x3', 'diferencia-ao100-3x3', '3x3')">
+            <label class="label-tiempo" id="ao100-3x3">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-3x3">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('3x3')">Todos</button>
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('3x3')">Modificar tiempo</button> 
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('3x3', 'alerta-guardado', 'texto-alerta-guardado')">Guardar</button> 
+            </div>
+
+        </section>
+
+        <!--Sección 4x4-->
+        <section id="4x4">
+
+            <h2>4x4</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-4x4-single" for="input2">Single</label>
+            <button class="boton" id="boton-4x4-single" onclick="modificartiempo('mod-single-4x4', 'boton-4x4-single', 'Single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-single-4x4" 
+            onkeypress="manejarenter(event, 'mod-single-4x4', 'single-4x4', 'diferencia-single-4x4', '4x4')">
+            <label class="label-tiempo" id="single-4x4">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-4x4">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-4x4-mo3" for="input2">mo3</label>
+            <button class="boton" id="boton-4x4-mo3" onclick="modificartiempo('mod-mo3-4x4', 'boton-4x4-mo3', 'mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-mo3-4x4" 
+            onkeypress="manejarenter(event, 'mod-mo3-4x4', 'mo3-4x4', 'diferencia-mo3-4x4', '4x4')">
+            <label class="label-tiempo" id="mo3-4x4">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-4x4">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-4x4-ao5" for="input2">ao5</label>
+            <button class="boton" id="boton-4x4-ao5" onclick="modificartiempo('mod-ao5-4x4', 'boton-4x4-ao5', 'ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-ao5-4x4" 
+            onkeypress="manejarenter(event, 'mod-ao5-4x4', 'ao5-4x4', 'diferencia-ao5-4x4', '4x4')">
+            <label class="label-tiempo" id="ao5-4x4">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-4x4">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-4x4-ao12" for="input2">ao12</label>
+            <button class="boton" id="boton-4x4-ao12" onclick="modificartiempo('mod-ao12-4x4', 'boton-4x4-ao12', 'ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-ao12-4x4" 
+            onkeypress="manejarenter(event, 'mod-ao12-4x4', 'ao12-4x4', 'diferencia-ao12-4x4', '4x4')">
+            <label class="label-tiempo" id="ao12-4x4">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-4x4">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-4x4-ao25" for="input2">ao25</label>
+            <button class="boton" id="boton-4x4-ao25" onclick="modificartiempo('mod-ao25-4x4', 'boton-4x4-ao25', 'ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-ao25-4x4" 
+            onkeypress="manejarenter(event, 'mod-ao25-4x4', 'ao25-4x4', 'diferencia-ao25-4x4', '4x4')">
+            <label class="label-tiempo" id="ao25-4x4">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao25-4x4">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-4x4-ao50" for="input2">ao50</label>
+            <button class="boton" id="boton-4x4-ao50" onclick="modificartiempo('mod-ao50-4x4', 'boton-4x4-ao50', 'ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-ao50-4x4" 
+            onkeypress="manejarenter(event, 'mod-ao50-4x4', 'ao50-4x4', 'diferencia-ao50-4x4', '4x4')">
+            <label class="label-tiempo" id="ao50-4x4">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-4x4">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-4x4-ao100" for="input2">ao100</label>
+            <button class="boton" id="boton-4x4-ao100" onclick="modificartiempo('mod-ao100-4x4', 'boton-4x4-ao100', 'ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-ao100-4x4" 
+            onkeypress="manejarenter(event, 'mod-ao100-4x4', 'ao100-4x4', 'diferencia-ao100-4x4', '4x4')">
+            <label class="label-tiempo" id="ao100-4x4">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-4x4">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('4x4')">Todos</button>
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('4x4')">Modificar tiempo</button> 
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('4x4')">Guardar</button>
+            </div>
+
+        </section>
+        <!--Sección 5x5-->
+        <section id="5x5">
+
+            <h2>5x5</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-5x5-single" for="input2">Single</label>
+            <button class="boton" id="boton-5x5-single" onclick="modificartiempo('mod-single-5x5', 'boton-5x5-single', 'Single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-single-5x5" 
+            onkeypress="manejarenter(event, 'mod-single-5x5', 'single-5x5', 'diferencia-single-5x5','5x5')">
+            <label class="label-tiempo" id="single-5x5">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-5x5">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-5x5-mo3" for="input2">mo3</label>
+            <button class="boton" id="boton-5x5-mo3" onclick="modificartiempo('mod-mo3-5x5', 'boton-5x5-mo3', 'mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-mo3-5x5" 
+            onkeypress="manejarenter(event, 'mod-mo3-5x5', 'mo3-5x5', 'diferencia-mo3-5x5','5x5')">
+            <label class="label-tiempo" id="mo3-5x5">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-5x5">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-5x5-ao5" for="input2">ao5</label>
+            <button class="boton" id="boton-5x5-ao5" onclick="modificartiempo('mod-ao5-5x5', 'boton-5x5-ao5', 'ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-ao5-5x5" 
+            onkeypress="manejarenter(event, 'mod-ao5-5x5', 'ao5-5x5', 'diferencia-ao5-5x5','5x5')">
+            <label class="label-tiempo" id="ao5-5x5">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-5x5">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-5x5-ao12" for="input2">ao12</label>
+            <button class="boton" id="boton-5x5-ao12" onclick="modificartiempo('mod-ao12-5x5', 'boton-5x5-ao12', 'ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-ao12-5x5" 
+            onkeypress="manejarenter(event, 'mod-ao12-5x5', 'ao12-5x5', 'diferencia-ao12-5x5','5x5')">
+            <label class="label-tiempo" id="ao12-5x5">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-5x5">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-5x5-ao25" for="input2">ao25</label>
+            <button class="boton" id="boton-5x5-ao25" onclick="modificartiempo('mod-ao25-5x5', 'boton-5x5-ao25', 'ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-ao25-5x5" 
+            onkeypress="manejarenter(event, 'mod-ao25-5x5', 'ao25-5x5', 'diferencia-ao25-5x5','5x5')">
+            <label class="label-tiempo" id="ao25-5x5">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao25-5x5">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-5x5-ao50" for="input2">ao50</label>
+            <button class="boton" id="boton-5x5-ao50" onclick="modificartiempo('mod-ao50-5x5', 'boton-5x5-ao50', 'ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-ao50-5x5" 
+            onkeypress="manejarenter(event, 'mod-ao50-5x5', 'ao50-5x5', 'diferencia-ao50-5x5','5x5')">
+            <label class="label-tiempo" id="ao50-5x5">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-5x5">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-5x5-ao100" for="input2">ao100</label>
+            <button class="boton" id="boton-5x5-ao100" onclick="modificartiempo('mod-ao100-5x5', 'boton-5x5-ao100', 'ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-ao100-5x5" 
+            onkeypress="manejarenter(event, 'mod-ao100-5x5', 'ao100-5x5', 'diferencia-ao100-5x5','5x5')">
+            <label class="label-tiempo" id="ao100-5x5">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-5x5">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('5x5')">Todos</button>
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('5x5')">Modificar tiempo</button> 
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('5x5', 'alerta-guardado', 'texto-alerta-guardado')">Guardar</button> 
+            </div>
+
+        </section>
+
+        <!--Sección 6x6-->
+        <section id="6x6">
+
+            <h2>6x6</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-6x6-single" for="input2">Single</label>
+            <button class="boton" id="boton-6x6-single" onclick="modificartiempo('mod-single-6x6', 'boton-6x6-single', 'Single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-single-6x6" 
+            onkeypress="manejarenter(event, 'mod-single-6x6', 'single-6x6', 'diferencia-single-6x6', '6x6')">
+            <label class="label-tiempo" id="single-6x6">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-6x6">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-6x6-mo3" for="input2">mo3</label>
+            <button class="boton" id="boton-6x6-mo3" onclick="modificartiempo('mod-mo3-6x6', 'boton-6x6-mo3', 'mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-mo3-6x6" 
+            onkeypress="manejarenter(event, 'mod-mo3-6x6', 'mo3-6x6', 'diferencia-mo3-6x6', '6x6')">
+            <label class="label-tiempo" id="mo3-6x6">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-6x6">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-6x6-ao5" for="input2">ao5</label>
+            <button class="boton" id="boton-6x6-ao5" onclick="modificartiempo('mod-ao5-6x6', 'boton-6x6-ao5', 'ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-ao5-6x6" 
+            onkeypress="manejarenter(event, 'mod-ao5-6x6', 'ao5-6x6', 'diferencia-ao5-6x6', '6x6')">
+            <label class="label-tiempo" id="ao5-6x6">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-6x6">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-6x6-ao12" for="input2">ao12</label>
+            <button class="boton" id="boton-6x6-ao12" onclick="modificartiempo('mod-ao12-6x6', 'boton-6x6-ao12', 'ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-ao12-6x6" 
+            onkeypress="manejarenter(event, 'mod-ao12-6x6', 'ao12-6x6', 'diferencia-ao12-6x6', '6x6')">
+            <label class="label-tiempo" id="ao12-6x6">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-6x6">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-6x6-ao25" for="input2">ao25</label>
+            <button class="boton" id="boton-6x6-ao25" onclick="modificartiempo('mod-ao25-6x6', 'boton-6x6-ao25', 'ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-ao25-6x6" 
+            onkeypress="manejarenter(event, 'mod-ao25-6x6', 'ao25-6x6', 'diferencia-ao25-6x6', '6x6')">
+            <label class="label-tiempo" id="ao25-6x6">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao25-6x6">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-6x6-ao50" for="input2">ao50</label>
+            <button class="boton" id="boton-6x6-ao50" onclick="modificartiempo('mod-ao50-6x6', 'boton-6x6-ao50', 'ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-ao50-6x6" 
+            onkeypress="manejarenter(event, 'mod-ao50-6x6', 'ao50-6x6', 'diferencia-ao50-6x6', '6x6')">
+            <label class="label-tiempo" id="ao50-6x6">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-6x6">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-6x6-ao100" for="input2">ao100</label>
+            <button class="boton" id="boton-6x6-ao100" onclick="modificartiempo('mod-ao100-6x6', 'boton-6x6-ao100', 'ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-ao100-6x6" 
+            onkeypress="manejarenter(event, 'mod-ao100-6x6', 'ao100-6x6', 'diferencia-ao100-6x6', '6x6')">
+            <label class="label-tiempo" id="ao100-6x6">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-6x6">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('6x6')">Todos</button>
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('6x6')">Modificar tiempo</button> 
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('6x6', 'alerta-guardado', 'texto-alerta-guardado')">Guardar</button> 
+            </div>
+
+        </section>
+
+        <!--Sección 7x7-->
+        <section id="7x7">
+
+            <h2>7x7</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-7x7-single" for="input2">Single</label>
+            <button class="boton" id="boton-7x7-single" onclick="modificartiempo('mod-single-7x7', 'boton-7x7-single', 'Single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-single-7x7" 
+            onkeypress="manejarenter(event, 'mod-single-7x7', 'single-7x7', 'diferencia-single-7x7', '7x7')">
+            <label class="label-tiempo" id="single-7x7">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-7x7">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-7x7-mo3" for="input2">mo3</label>
+            <button class="boton" id="boton-7x7-mo3" onclick="modificartiempo('mod-mo3-7x7', 'boton-7x7-mo3', 'mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-mo3-7x7" 
+            onkeypress="manejarenter(event, 'mod-mo3-7x7', 'mo3-7x7', 'diferencia-mo3-7x7', '7x7')">
+            <label class="label-tiempo" id="mo3-7x7">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-7x7">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-7x7-ao5" for="input2">ao5</label>
+            <button class="boton" id="boton-7x7-ao5" onclick="modificartiempo('mod-ao5-7x7', 'boton-7x7-ao5', 'ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-ao5-7x7" 
+            onkeypress="manejarenter(event, 'mod-ao5-7x7', 'ao5-7x7', 'diferencia-ao5-7x7', '7x7')">
+            <label class="label-tiempo" id="ao5-7x7">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-7x7">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-7x7-ao12" for="input2">ao12</label>
+            <button class="boton" id="boton-7x7-ao12" onclick="modificartiempo('mod-ao12-7x7', 'boton-7x7-ao12', 'ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-ao12-7x7" 
+            onkeypress="manejarenter(event, 'mod-ao12-7x7', 'ao12-7x7', 'diferencia-ao12-7x7', '7x7')">
+            <label class="label-tiempo" id="ao12-7x7">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-7x7">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-7x7-ao25" for="input2">ao25</label>
+            <button class="boton" id="boton-7x7-ao25" onclick="modificartiempo('mod-ao25-7x7', 'boton-7x7-ao25', 'ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-ao25-7x7" 
+            onkeypress="manejarenter(event, 'mod-ao25-7x7', 'ao25-7x7', 'diferencia-ao25-7x7', '7x7')">
+            <label class="label-tiempo" id="ao25-7x7">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao25-7x7">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-7x7-ao50" for="input2">ao50</label>
+            <button class="boton" id="boton-7x7-ao50" onclick="modificartiempo('mod-ao50-7x7', 'boton-7x7-ao50', 'ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-ao50-7x7" 
+            onkeypress="manejarenter(event, 'mod-ao50-7x7', 'ao50-7x7', 'diferencia-ao50-7x7', '7x7')">
+            <label class="label-tiempo" id="ao50-7x7">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-7x7">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-7x7-ao100" for="input2">ao100</label>
+            <button class="boton" id="boton-7x7-ao100" onclick="modificartiempo('mod-ao100-7x7', 'boton-7x7-ao100', 'ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-ao100-7x7" 
+            onkeypress="manejarenter(event, 'mod-ao100-7x7', 'ao100-7x7', 'diferencia-ao100-7x7', '7x7')">
+            <label class="label-tiempo" id="ao100-7x7">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-7x7">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('7x7')">Todos</button>
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('7x7')">Modificar tiempo</button> 
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('7x7', 'alerta-guardado', 'texto-alerta-guardado')">Guardar</button> 
+            </div>
+
+        </section>
+
+        <!--Sección 3X3 OH-->
+        <section id="3x3oh">
+
+            <h2>3x3 OH</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3oh-single" for="input2">Single</label>
+            <button class="boton" id="boton-3x3oh-single" onclick="modificartiempo('mod-single-3x3oh', 'boton-3x3oh-single', 'Single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-single-3x3oh" 
+            onkeypress="manejarenter(event, 'mod-single-3x3oh', 'single-3x3oh', 'diferencia-single-3x3oh', '3x3oh')">
+            <label class="label-tiempo" id="single-3x3oh">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-3x3oh">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3oh-mo3" for="input2">mo3</label>
+            <button class="boton" id="boton-3x3oh-mo3" onclick="modificartiempo('mod-mo3-3x3oh', 'boton-3x3oh-mo3', 'mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-mo3-3x3oh" 
+            onkeypress="manejarenter(event, 'mod-mo3-3x3oh', 'mo3-3x3oh', 'diferencia-mo3-3x3oh', '3x3oh')">
+            <label class="label-tiempo" id="mo3-3x3oh">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-3x3oh">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3oh-ao5" for="input2">ao5</label>
+            <button class="boton" id="boton-3x3oh-ao5" onclick="modificartiempo('mod-ao5-3x3oh', 'boton-3x3oh-ao5', 'ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-ao5-3x3oh" 
+            onkeypress="manejarenter(event, 'mod-ao5-3x3oh', 'ao5-3x3oh', 'diferencia-ao5-3x3oh', '3x3oh')">
+            <label class="label-tiempo" id="ao5-3x3oh">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-3x3oh">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3oh-ao12" for="input2">ao12</label>
+            <button class="boton" id="boton-3x3oh-ao12" onclick="modificartiempo('mod-ao12-3x3oh', 'boton-3x3oh-ao12', 'ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-ao12-3x3oh" 
+            onkeypress="manejarenter(event, 'mod-ao12-3x3oh', 'ao12-3x3oh', 'diferencia-ao12-3x3oh', '3x3oh')">
+            <label class="label-tiempo" id="ao12-3x3oh">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-3x3oh">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3oh-ao25" for="input2">ao25</label>
+            <button class="boton" id="boton-3x3oh-ao25" onclick="modificartiempo('mod-ao25-3x3oh', 'boton-3x3oh-ao25', 'ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-ao25-3x3oh" 
+            onkeypress="manejarenter(event, 'mod-ao25-3x3oh', 'ao25-3x3oh', 'diferencia-ao25-3x3oh', '3x3oh')">
+            <label class="label-tiempo" id="ao25-3x3oh">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao25-3x3oh">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3oh-ao50" for="input2">ao50</label>
+            <button class="boton" id="boton-3x3oh-ao50" onclick="modificartiempo('mod-ao50-3x3oh', 'boton-3x3oh-ao50', 'ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-ao50-3x3oh" 
+            onkeypress="manejarenter(event, 'mod-ao50-3x3oh', 'ao50-3x3oh', 'diferencia-ao50-3x3oh', '3x3oh')">
+            <label class="label-tiempo" id="ao50-3x3oh">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-3x3oh">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3oh-ao100" for="input2">ao100</label>
+            <button class="boton" id="boton-3x3oh-ao100" onclick="modificartiempo('mod-ao100-3x3oh', 'boton-3x3oh-ao100', 'ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-ao100-3x3oh" 
+            onkeypress="manejarenter(event, 'mod-ao100-3x3oh', 'ao100-3x3oh', 'diferencia-ao100-3x3oh', '3x3oh')">
+            <label class="label-tiempo" id="ao100-3x3oh">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-3x3oh">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('3x3oh')">Todos</button>
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('3x3oh')">Modificar tiempo</button> 
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('3x3oh', 'alerta-guardado', 'texto-alerta-guardado')">Guardar</button> 
+            </div>
+
+        </section>
+
+        <!--Sección Pyraminx-->
+        <section id="pyraminx">
+
+            <h2>Pyraminx</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-pyraminx-single" for="input2">Single</label>
+            <button class="boton" id="boton-pyraminx-single" onclick="modificartiempo('mod-single-pyraminx', 'boton-pyraminx-single', 'Single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-single-pyraminx" 
+            onkeypress="manejarenter(event, 'mod-single-pyraminx', 'single-pyraminx', 'diferencia-single-pyraminx', 'pyraminx')">
+            <label class="label-tiempo" id="single-pyraminx">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-pyraminx">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-pyraminx-mo3" for="input2">mo3</label>
+            <button class="boton" id="boton-pyraminx-mo3" onclick="modificartiempo('mod-mo3-pyraminx', 'boton-pyraminx-mo3', 'mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-mo3-pyraminx" 
+            onkeypress="manejarenter(event, 'mod-mo3-pyraminx', 'mo3-pyraminx', 'diferencia-mo3-pyraminx', 'pyraminx')">
+            <label class="label-tiempo" id="mo3-pyraminx">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-pyraminx">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-pyraminx-ao5" for="input2">ao5</label>
+            <button class="boton" id="boton-pyraminx-ao5" onclick="modificartiempo('mod-ao5-pyraminx', 'boton-pyraminx-ao5', 'ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-ao5-pyraminx" 
+            onkeypress="manejarenter(event, 'mod-ao5-pyraminx', 'ao5-pyraminx', 'diferencia-ao5-pyraminx', 'pyraminx')">
+            <label class="label-tiempo" id="ao5-pyraminx">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-pyraminx">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-pyraminx-ao12" for="input2">ao12</label>
+            <button class="boton" id="boton-pyraminx-ao12" onclick="modificartiempo('mod-ao12-pyraminx', 'boton-pyraminx-ao12', 'ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-ao12-pyraminx" 
+            onkeypress="manejarenter(event, 'mod-ao12-pyraminx', 'ao12-pyraminx', 'diferencia-ao12-pyraminx', 'pyraminx')">
+            <label class="label-tiempo" id="ao12-pyraminx">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-pyraminx">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-pyraminx-ao25" for="input2">ao25</label>
+            <button class="boton" id="boton-pyraminx-ao25" onclick="modificartiempo('mod-ao25-pyraminx', 'boton-pyraminx-ao25', 'ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-ao25-pyraminx" 
+            onkeypress="manejarenter(event, 'mod-ao25-pyraminx', 'ao25-pyraminx', 'diferencia-ao25-pyraminx', 'pyraminx')">
+            <label class="label-tiempo" id="ao25-pyraminx">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao25-pyraminx">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-pyraminx-ao50" for="input2">ao50</label>
+            <button class="boton" id="boton-pyraminx-ao50" onclick="modificartiempo('mod-ao50-pyraminx', 'boton-pyraminx-ao50', 'ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-ao50-pyraminx" 
+            onkeypress="manejarenter(event, 'mod-ao50-pyraminx', 'ao50-pyraminx', 'diferencia-ao50-pyraminx', 'pyraminx')">
+            <label class="label-tiempo" id="ao50-pyraminx">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-pyraminx">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-pyraminx-ao100" for="input2">ao100</label>
+            <button class="boton" id="boton-pyraminx-ao100" onclick="modificartiempo('mod-ao100-pyraminx', 'boton-pyraminx-ao100', 'ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-ao100-pyraminx" 
+            onkeypress="manejarenter(event, 'mod-ao100-pyraminx', 'ao100-pyraminx', 'diferencia-ao100-pyraminx', 'pyraminx')">
+            <label class="label-tiempo" id="ao100-pyraminx">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-pyraminx">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('pyraminx')">Todos</button>
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('pyraminx')">Modificar tiempo</button> 
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('pyraminx', 'alerta-guardado', 'texto-alerta-guardado')">Guardar</button> 
+            </div>
+
+        </section>
+
+        <!--Sección Megaminx-->
+        <section id="megaminx">
+
+            <h2>Megaminx</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-megaminx-single" for="input2">Single</label>
+            <button class="boton" id="boton-megaminx-single" onclick="modificartiempo('mod-single-megaminx', 'boton-megaminx-single', 'Single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-single-megaminx" 
+            onkeypress="manejarenter(event, 'mod-single-megaminx', 'single-megaminx', 'diferencia-single-megaminx', 'megaminx')">
+            <label class="label-tiempo" id="single-megaminx">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-megaminx">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-megaminx-mo3" for="input2">mo3</label>
+            <button class="boton" id="boton-megaminx-mo3" onclick="modificartiempo('mod-mo3-megaminx', 'boton-megaminx-mo3', 'mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-mo3-megaminx" 
+            onkeypress="manejarenter(event, 'mod-mo3-megaminx', 'mo3-megaminx', 'diferencia-mo3-megaminx', 'megaminx')">
+            <label class="label-tiempo" id="mo3-megaminx">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-megaminx">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-megaminx-ao5" for="input2">ao5</label>
+            <button class="boton" id="boton-megaminx-ao5" onclick="modificartiempo('mod-ao5-megaminx', 'boton-megaminx-ao5', 'ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-ao5-megaminx" 
+            onkeypress="manejarenter(event, 'mod-ao5-megaminx', 'ao5-megaminx', 'diferencia-ao5-megaminx', 'megaminx')">
+            <label class="label-tiempo" id="ao5-megaminx">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-megaminx">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-megaminx-ao12" for="input2">ao12</label>
+            <button class="boton" id="boton-megaminx-ao12" onclick="modificartiempo('mod-ao12-megaminx', 'boton-megaminx-ao12', 'ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-ao12-megaminx" 
+            onkeypress="manejarenter(event, 'mod-ao12-megaminx', 'ao12-megaminx', 'diferencia-ao12-megaminx', 'megaminx')">
+            <label class="label-tiempo" id="ao12-megaminx">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-megaminx">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-megaminx-ao25" for="input2">ao25</label>
+            <button class="boton" id="boton-megaminx-ao25" onclick="modificartiempo('mod-ao25-megaminx', 'boton-megaminx-ao25', 'ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-ao25-megaminx" 
+            onkeypress="manejarenter(event, 'mod-ao25-megaminx', 'ao25-megaminx', 'diferencia-ao25-megaminx', 'megaminx')">
+            <label class="label-tiempo" id="ao25-megaminx">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao25-megaminx">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-megaminx-ao50" for="input2">ao50</label>
+            <button class="boton" id="boton-megaminx-ao50" onclick="modificartiempo('mod-ao50-megaminx', 'boton-megaminx-ao50', 'ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-ao50-megaminx" 
+            onkeypress="manejarenter(event, 'mod-ao50-megaminx', 'ao50-megaminx', 'diferencia-ao50-megaminx', 'megaminx')">
+            <label class="label-tiempo" id="ao50-megaminx">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-megaminx">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-megaminx-ao100" for="input2">ao100</label>
+            <button class="boton" id="boton-megaminx-ao100" onclick="modificartiempo('mod-ao100-megaminx', 'boton-megaminx-ao100', 'ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-ao100-megaminx" 
+            onkeypress="manejarenter(event, 'mod-ao100-megaminx', 'ao100-megaminx', 'diferencia-ao100-megaminx', 'megaminx')">
+            <label class="label-tiempo" id="ao100-megaminx">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-megaminx">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('megaminx')">Todos</button>
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('megaminx')">Modificar tiempo</button> 
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('megaminx', 'alerta-guardado', 'texto-alerta-guardado')">Guardar</button> 
+            </div>
+
+        </section>
+
+        <!--Sección Skewb-->
+        <section id="skewb">
+
+            <h2>Skewb</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-skewb-single" for="input2">Single</label>
+            <button class="boton" id="boton-skewb-single" onclick="modificartiempo('mod-single-skewb', 'boton-skewb-single', 'Single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-single-skewb" 
+            onkeypress="manejarenter(event, 'mod-single-skewb', 'single-skewb', 'diferencia-single-skewb', 'skewb')">
+            <label class="label-tiempo" id="single-skewb">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-skewb">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-skewb-mo3" for="input2">mo3</label>
+            <button class="boton" id="boton-skewb-mo3" onclick="modificartiempo('mod-mo3-skewb', 'boton-skewb-mo3', 'mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-mo3-skewb" 
+            onkeypress="manejarenter(event, 'mod-mo3-skewb', 'mo3-skewb', 'diferencia-mo3-skewb', 'skewb')">
+            <label class="label-tiempo" id="mo3-skewb">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-skewb">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-skewb-ao5" for="input2">ao5</label>
+            <button class="boton" id="boton-skewb-ao5" onclick="modificartiempo('mod-ao5-skewb', 'boton-skewb-ao5', 'ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-ao5-skewb" 
+            onkeypress="manejarenter(event, 'mod-ao5-skewb', 'ao5-skewb', 'diferencia-ao5-skewb', 'skewb')">
+            <label class="label-tiempo" id="ao5-skewb">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-skewb">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-skewb-ao12" for="input2">ao12</label>
+            <button class="boton" id="boton-skewb-ao12" onclick="modificartiempo('mod-ao12-skewb', 'boton-skewb-ao12', 'ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-ao12-skewb" 
+            onkeypress="manejarenter(event, 'mod-ao12-skewb', 'ao12-skewb', 'diferencia-ao12-skewb', 'skewb')">
+            <label class="label-tiempo" id="ao12-skewb">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-skewb">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-skewb-ao25" for="input2">ao25</label>
+            <button class="boton" id="boton-skewb-ao25" onclick="modificartiempo('mod-ao25-skewb', 'boton-skewb-ao25', 'ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-ao25-skewb" 
+            onkeypress="manejarenter(event, 'mod-ao25-skewb', 'ao25-skewb', 'diferencia-ao25-skewb', 'skewb')">
+            <label class="label-tiempo" id="ao25-skewb">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao25-skewb">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-skewb-ao50" for="input2">ao50</label>
+            <button class="boton" id="boton-skewb-ao50" onclick="modificartiempo('mod-ao50-skewb', 'boton-skewb-ao50', 'ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-ao50-skewb" 
+            onkeypress="manejarenter(event, 'mod-ao50-skewb', 'ao50-skewb', 'diferencia-ao50-skewb', 'skewb')">
+            <label class="label-tiempo" id="ao50-skewb">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-skewb">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-skewb-ao100" for="input2">ao100</label>
+            <button class="boton" id="boton-skewb-ao100" onclick="modificartiempo('mod-ao100-skewb', 'boton-skewb-ao100', 'ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-ao100-skewb" 
+            onkeypress="manejarenter(event, 'mod-ao100-skewb', 'ao100-skewb', 'diferencia-ao100-skewb', 'skewb')">
+            <label class="label-tiempo" id="ao100-skewb">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-skewb">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('skewb')">Todos</button> 
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('skewb')">Modificar tiempo</button> 
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('skewb')">Guardar</button>
+            </div>
+
+        </section>
+
+        <!--Sección Square-1-->
+        <section id="square">
+
+            <h2>Square-1</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-square-single" for="input2">Single</label>
+            <button class="boton" id="boton-square-single" onclick="modificartiempo('mod-single-square', 'boton-square-single', 'Single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-single-square" 
+            onkeypress="manejarenter(event, 'mod-single-square', 'single-square', 'diferencia-single-square', 'square')">
+            <label class="label-tiempo" id="single-square">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-square">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-square-mo3" for="input2">mo3</label>
+            <button class="boton" id="boton-square-mo3" onclick="modificartiempo('mod-mo3-square', 'boton-square-mo3', 'mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-mo3-square" 
+            onkeypress="manejarenter(event, 'mod-mo3-square', 'mo3-square', 'diferencia-mo3-square', 'square')">
+            <label class="label-tiempo" id="mo3-square">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-square">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-square-ao5" for="input2">ao5</label>
+            <button class="boton" id="boton-square-ao5" onclick="modificartiempo('mod-ao5-square', 'boton-square-ao5', 'ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-ao5-square" 
+            onkeypress="manejarenter(event, 'mod-ao5-square', 'ao5-square', 'diferencia-ao5-square', 'square')">
+            <label class="label-tiempo" id="ao5-square">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-square">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-square-ao12" for="input2">ao12</label>
+            <button class="boton" id="boton-square-ao12" onclick="modificartiempo('mod-ao12-square', 'boton-square-ao12', 'ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-ao12-square" 
+            onkeypress="manejarenter(event, 'mod-ao12-square', 'ao12-square', 'diferencia-ao12-square', 'square')">
+            <label class="label-tiempo" id="ao12-square">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-square">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-square-ao25" for="input2">ao25</label>
+            <button class="boton" id="boton-square-ao25" onclick="modificartiempo('mod-ao25-square', 'boton-square-ao25', 'ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-ao25-square" 
+            onkeypress="manejarenter(event, 'mod-ao25-square', 'ao25-square', 'diferencia-ao25-square', 'square')">
+            <label class="label-tiempo" id="ao25-square">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao25-square">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-square-ao50" for="input2">ao50</label>
+            <button class="boton" id="boton-square-ao50" onclick="modificartiempo('mod-ao50-square', 'boton-square-ao50', 'ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-ao50-square" 
+            onkeypress="manejarenter(event, 'mod-ao50-square', 'ao50-square', 'diferencia-ao50-square', 'square')">
+            <label class="label-tiempo" id="ao50-square">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-square">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-square-ao100" for="input2">ao100</label>
+            <button class="boton" id="boton-square-ao100" onclick="modificartiempo('mod-ao100-square', 'boton-square-ao100', 'ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-ao100-square" 
+            onkeypress="manejarenter(event, 'mod-ao100-square', 'ao100-square', 'diferencia-ao100-square', 'square')">
+            <label class="label-tiempo" id="ao100-square">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-square">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('square')">Todos</button>
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('square')">Modificar tiempo</button> 
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('square', 'alerta-guardado', 'texto-alerta-guardado')">Guardar</button> 
+            </div>
+
+        </section>
+
+        <!--Sección Clock-->
+        <section id="clock">
+
+            <h2>Clock</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-clock-single" for="input2">Single</label>
+            <button class="boton" id="boton-clock-single" onclick="modificartiempo('mod-single-clock', 'boton-clock-single', 'Single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-single-clock" 
+            onkeypress="manejarenter(event, 'mod-single-clock', 'single-clock', 'diferencia-single-clock', 'clock')">
+            <label class="label-tiempo" id="single-clock">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-clock">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-clock-mo3" for="input2">mo3</label>
+            <button class="boton" id="boton-clock-mo3" onclick="modificartiempo('mod-mo3-clock', 'boton-clock-mo3', 'mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-mo3-clock" 
+            onkeypress="manejarenter(event, 'mod-mo3-clock', 'mo3-clock', 'diferencia-mo3-clock', 'clock')">
+            <label class="label-tiempo" id="mo3-clock">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-clock">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-clock-ao5" for="input2">ao5</label>
+            <button class="boton" id="boton-clock-ao5" onclick="modificartiempo('mod-ao5-clock', 'boton-clock-ao5', 'ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-ao5-clock" 
+            onkeypress="manejarenter(event, 'mod-ao5-clock', 'ao5-clock', 'diferencia-ao5-clock', 'clock')">
+            <label class="label-tiempo" id="ao5-clock">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-clock">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-clock-ao12" for="input2">ao12</label>
+            <button class="boton" id="boton-clock-ao12" onclick="modificartiempo('mod-ao12-clock', 'boton-clock-ao12', 'ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-ao12-clock" 
+            onkeypress="manejarenter(event, 'mod-ao12-clock', 'ao12-clock', 'diferencia-ao12-clock', 'clock')">
+            <label class="label-tiempo" id="ao12-clock">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-clock">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-clock-ao25" for="input2">ao25</label>
+            <button class="boton" id="boton-clock-ao25" onclick="modificartiempo('mod-ao25-clock', 'boton-clock-ao25', 'ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-ao25-clock" 
+            onkeypress="manejarenter(event, 'mod-ao25-clock', 'ao25-clock', 'diferencia-ao25-clock', 'clock')">
+            <label class="label-tiempo" id="ao25-clock">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao25-clock">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-clock-ao50" for="input2">ao50</label>
+            <button class="boton" id="boton-clock-ao50" onclick="modificartiempo('mod-ao50-clock', 'boton-clock-ao50', 'ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-ao50-clock" 
+            onkeypress="manejarenter(event, 'mod-ao50-clock', 'ao50-clock', 'diferencia-ao50-clock', 'clock')">
+            <label class="label-tiempo" id="ao50-clock">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-clock">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-clock-ao100" for="input2">ao100</label>
+            <button class="boton" id="boton-clock-ao100" onclick="modificartiempo('mod-ao100-clock', 'boton-clock-ao100', 'ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-ao100-clock" 
+            onkeypress="manejarenter(event, 'mod-ao100-clock', 'ao100-clock', 'diferencia-ao100-clock', 'clock')">
+            <label class="label-tiempo" id="ao100-clock">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-clock">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('clock')">Todos</button>
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('clock', 'alerta-guardado', 'texto-alerta-guardado')">Guardar</button> 
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('clock')">Modificar tiempo</button> 
+            </div>
+
+        </section>
+
+        <!--Sección 3x3 BLD-->
+        <section id="3x3bld">
+
+            <h2>3x3 BLD</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3bld-single" for="input2">Single</label>
+            <button class="boton" id="boton-3x3bld-single" onclick="modificartiempo('mod-3x3bld-single', 'boton-3x3bld-single', '3x3bld-single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-3x3bld-single" 
+            onkeypress="manejarenter(event, 'mod-3x3bld-single', '3x3bld-single', 'diferencia-single-3x3bld')">
+            <label class="label-tiempo" id="3x3bld-single">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-3x3bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3bld-mo3" for="input2">mo3</label>
+            <button class="boton" id="boton-3x3bld-mo3" onclick="modificartiempo('mod-3x3bld-mo3', 'boton-3x3bld-mo3', '3x3bld-mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-3x3bld-mo3" 
+            onkeypress="manejarenter(event, 'mod-3x3bld-mo3', '3x3bld-mo3', 'diferencia-mo3-3x3bld')">
+            <label class="label-tiempo" id="3x3bld-mo3">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-3x3bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3bld-ao5" for="input2">ao5</label>
+            <button class="boton" id="boton-3x3bld-ao5" onclick="modificartiempo('mod-3x3bld-ao5', 'boton-3x3bld-ao5', '3x3bld-ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-3x3bld-ao5" 
+            onkeypress="manejarenter(event, 'mod-3x3bld-ao5', '3x3bld-ao5', 'diferencia-ao5-3x3bld')">
+            <label class="label-tiempo" id="3x3bld-ao5">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-3x3bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3bld-ao12" for="input2">ao12</label>
+            <button class="boton" id="boton-3x3bld-ao12" onclick="modificartiempo('mod-ao12-3x3bld', 'boton-3x3bld-ao12', '3x3bld-ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-3x3bld-ao12" 
+            onkeypress="manejarenter(event, 'mod-3x3bld-ao12', '3x3bld-ao12', 'diferencia-3x3bld-ao12')">
+            <label class="label-tiempo" id="3x3bld-ao12">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-3x3bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3bld-ao25" for="input2">ao25</label>
+            <button class="boton" id="boton-3x3bld-ao25" onclick="modificartiempo('mod-ao25-3x3bld', 'boton-3x3bld-ao25', '3x3bld-ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-3x3bld-ao25" 
+            onkeypress="manejarenter(event, 'mod-3x3bld-ao25', '3x3bld-ao25', 'diferencia-3x3bld-ao25')">
+            <label class="label-tiempo" id="3x3bld-ao25">0,00</label>
+            <label class="label-diferencia" id="diferencia-3x3bld-ao25">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3bld-ao50" for="input2">ao50</label>
+            <button class="boton" id="boton-3x3bld-ao50" onclick="modificartiempo('mod-ao50-3x3bld', 'boton-3x3bld-ao50', '3x3bld-ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-3x3bld-ao50" 
+            onkeypress="manejarenter(event, 'mod-3x3bld-ao50', '3x3bld-ao50', 'diferencia-3x3bld-ao50')">
+            <label class="label-tiempo" id="3x3bld-ao50">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-3x3bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3bld-ao100" for="input2">ao100</label>
+            <button class="boton" id="boton-3x3bld-ao100" onclick="modificartiempo('mod-3x3bld-ao100', 'boton-3x3bld-ao100', '3x3bld-ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-3x3bld-ao100" 
+            onkeypress="manejarenter(event, 'mod-3x3bld-ao100', '3x3bld-ao100', 'diferencia-ao100-3x3bld')">
+            <label class="label-tiempo" id="3x3bld-ao100">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-3x3bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('3x3bld')">Todos</button>
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('3x3bld')">Modificar tiempo</button> 
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('3x3bld', 'alerta-guardado', 'texto-alerta-guardado')">Guardar</button> 
+            </div>
+
+        </section>
+
+        <!--Sección 4x4 BLD-->
+        <section id="4x4bld">
+
+            <h2>4x4 BLD</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-4x4bld-single" for="input2">Single</label>
+            <button class="boton" id="boton-4x4bld-single" onclick="modificartiempo('mod-4x4bld-single', 'boton-4x4bld-single', '4x4bld-single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-4x4bld-single" 
+            onkeypress="manejarenter(event, 'mod-4x4bld-single', '4x4bld-single', 'diferencia-single-4x4bld','4x4bld')">
+            <label class="label-tiempo" id="4x4bld-single">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-4x4bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-4x4bld-mo3" for="input2">mo3</label>
+            <button class="boton" id="boton-4x4bld-mo3" onclick="modificartiempo('mod-4x4bld-mo3', 'boton-4x4bld-mo3', '4x4bld-mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-4x4bld-mo3" 
+            onkeypress="manejarenter(event, 'mod-4x4bld-mo3', '4x4bld-mo3', 'diferencia-mo3-4x4bld','4x4bld')">
+            <label class="label-tiempo" id="4x4bld-mo3">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-4x4bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-4x4bld-ao5" for="input2">ao5</label>
+            <button class="boton" id="boton-4x4bld-ao5" onclick="modificartiempo('mod-4x4bld-ao5', 'boton-4x4bld-ao5', '4x4bld-ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-4x4bld-ao5" 
+            onkeypress="manejarenter(event, 'mod-4x4bld-ao5', '4x4bld-ao5', 'diferencia-ao5-4x4bld','4x4bld')">
+            <label class="label-tiempo" id="4x4bld-ao5">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-4x4bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-4x4bld-ao12" for="input2">ao12</label>
+            <button class="boton" id="boton-4x4bld-ao12" onclick="modificartiempo('mod-4x4bld-ao12', 'boton-4x4bld-ao12', '4x4bld-ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-4x4bld-ao12" 
+            onkeypress="manejarenter(event, 'mod-4x4bld-ao12', '4x4bld-ao12', 'diferencia-ao12-4x4bld','4x4bld')">
+            <label class="label-tiempo" id="4x4bld-ao12">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-4x4bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-4x4bld-ao25" for="input2">ao25</label>
+            <button class="boton" id="boton-4x4bld-ao25" onclick="modificartiempo('mod-4x4bld-ao25', 'boton-4x4bld-ao25', '4x4bld-ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-4x4bld-ao25" 
+            onkeypress="manejarenter(event, 'mod-4x4bld-ao25', '4x4bld-ao25', 'diferencia-ao25-4x4bld','4x4bld')">
+            <label class="label-tiempo" id="4x4bld-ao25">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao25-4x4bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-4x4bld-ao50" for="input2">ao50</label>
+            <button class="boton" id="boton-4x4bld-ao50" onclick="modificartiempo('mod-4x4bld-ao50', 'boton-4x4bld-ao50', '4x4bld-ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-4x4bld-ao50" 
+            onkeypress="manejarenter(event, 'mod-4x4bld-ao50', '4x4bld-ao50', 'diferencia-ao50-4x4bld','4x4bld')">
+            <label class="label-tiempo" id="4x4bld-ao50">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-4x4bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-4x4bld-ao100" for="input2">ao100</label>
+            <button class="boton" id="boton-4x4bld-ao100" onclick="modificartiempo('mod-4x4bld-ao100', 'boton-4x4bld-ao100', '4x4bld-ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-4x4bld-ao100" 
+            onkeypress="manejarenter(event, 'mod-4x4bld-ao100', '4x4bld-ao100', 'diferencia-ao100-4x4bld','4x4bld')">
+            <label class="label-tiempo" id="4x4bld-ao100">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-4x4bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('4x4bld')">Todos</button>
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('4x4bld')">Modificar tiempo</button> 
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('4x4bld', 'alerta-guardado', 'texto-alerta-guardado')">Guardar</button> 
+            </div>
+
+        </section>
+
+        <!--Sección 5x5 BLD-->
+        <section id="5x5bld">
+
+            <h2>5x5 BLD</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-5x5bld-single" for="input2">Single</label>
+            <button class="boton" id="boton-5x5bld-single" onclick="modificartiempo('mod-5x5bld-single', 'boton-5x5bld-single', '5x5bld-single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-5x5bld-single" 
+            onkeypress="manejarenter(event, 'mod-5x5bld-single', '5x5bld-single', 'diferencia-single-5x5bld', '5x5bld')">
+            <label class="label-tiempo" id="5x5bld-single">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-5x5bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-5x5bld-mo3" for="input2">mo3</label>
+            <button class="boton" id="boton-5x5bld-mo3" onclick="modificartiempo('mod-5x5bld-mo3', 'boton-5x5bld-mo3', '5x5bld-mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-5x5bld-mo3" 
+            onkeypress="manejarenter(event, 'mod-5x5bld-mo3', '5x5bld-mo3', 'diferencia-mo3-5x5bld', '5x5bld')">
+            <label class="label-tiempo" id="5x5bld-mo3">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-5x5bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-5x5bld-ao5" for="input2">ao5</label>
+            <button class="boton" id="boton-5x5bld-ao5" onclick="modificartiempo('mod-5x5bld-ao5', 'boton-5x5bld-ao5', '5x5bld-ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-5x5bld-ao5" 
+            onkeypress="manejarenter(event, 'mod-5x5bld-ao5', '5x5bld-ao5', 'diferencia--ao55x5bld')">
+            <label class="label-tiempo" id="5x5bld-ao5">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-5x5bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-5x5bld-ao12" for="input2">ao12</label>
+            <button class="boton" id="boton-5x5bld-ao12" onclick="modificartiempo('mod-5x5bld-ao12', 'boton-5x5bld-ao12', '5x5bld-ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-5x5bld-ao12" 
+            onkeypress="manejarenter(event, 'mod-5x5bld-ao12', '5x5bld-ao12', 'diferencia-ao12-5x5bld', '5x5bld')">
+            <label class="label-tiempo" id="5x5bld-ao12">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-5x5bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-5x5bld-ao25" for="input2">ao25</label>
+            <button class="boton" id="boton-5x5bld-ao25" onclick="modificartiempo('mod-5x5bld-ao25', 'boton-5x5bld-ao25', '5x5bld-ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-5x5bld-ao25" 
+            onkeypress="manejarenter(event, 'mod-5x5bld-ao25', '5x5bld-ao25', 'diferencia-ao25-5x5bld', '5x5bld')">
+            <label class="label-tiempo" id="5x5bld-ao25">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao25-5x5bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-5x5bld-ao50" for="input2">ao50</label>
+            <button class="boton" id="boton-5x5bld-ao50" onclick="modificartiempo('mod-5x5bld-ao50', 'boton-5x5bld-ao50', '5x5bld-ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-5x5bld-ao50" 
+            onkeypress="manejarenter(event, 'mod-5x5bld-ao50', '5x5bld-ao50', 'diferencia-ao50-5x5bld', '5x5bld')">
+            <label class="label-tiempo" id="5x5bld-ao50">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-5x5bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-5x5bld-ao100" for="input2">ao100</label>
+            <button class="boton" id="boton-5x5bld-ao100" onclick="modificartiempo('mod-5x5bld-ao100', 'boton-5x5bld-ao100', '5x5bld-ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-5x5bld-ao100" 
+            onkeypress="manejarenter(event, 'mod-5x5bld-ao100', '5x5bld-ao100', 'diferencia-ao100-5x5bld', '5x5bld')">
+            <label class="label-tiempo" id="5x5bld-ao100">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-5x5bld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('5x5bld')">Todos</button>
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('5x5bld', 'alerta-guardado', 'texto-alerta-guardado')">Guardar</button> 
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('5x5bld')">Modificar tiempo</button> 
+            </div>
+
+        </section>
+
+        <!--Sección 3x3 Multi BLD-->
+        <section id="3x3multibld">
+
+            <h2>3x3 Multi BLD</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3multibld-single" for="input2">Single</label>
+            <button class="boton" id="boton-3x3multibld-single" onclick="modificartiempo('mod-3x3multibld-single', 'boton-3x3multibld-single', '3x3multibld-single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-3x3multibld-single" 
+            onkeypress="manejarenter(event, 'mod-3x3multibld-single', '3x3multibld-single', 'diferencia-single-3x3multibld','3x3multibld')">
+            <label class="label-tiempo" id="3x3multibld-single">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-3x3multibld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3multibld-mo3" for="input2">mo3</label>
+            <button class="boton" id="boton-3x3multibld-mo3" onclick="modificartiempo('mod-3x3multibld-mo3', 'boton-3x3multibld-mo3', '3x3multibld-mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-3x3multibld-mo3" 
+            onkeypress="manejarenter(event, 'mod-3x3multibld-mo3', '3x3multibld-mo3', 'diferencia-mo3-3x3multibld','3x3multibld')">
+            <label class="label-tiempo" id="3x3multibld-mo3">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-3x3multibld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3multibld-ao5" for="input2">ao5</label>
+            <button class="boton" id="boton-3x3multibld-ao5" onclick="modificartiempo('mod-3x3multibld-ao5', 'boton-3x3multibld-ao5', '3x3multibld-ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-3x3multibld-ao5" 
+            onkeypress="manejarenter(event, 'mod-3x3multibld-ao5', '3x3multibld-ao5', 'diferencia-ao5-3x3multibld','3x3multibld')">
+            <label class="label-tiempo" id="3x3multibld-ao5">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-3x3multibld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3multibld-ao12" for="input2">ao12</label>
+            <button class="boton" id="boton-3x3multibld-ao12" onclick="modificartiempo('mod-3x3multibld-ao12', 'boton-3x3multibld-ao12', '3x3multibld-ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-3x3multibld-ao12" 
+            onkeypress="manejarenter(event, 'mod-3x3multibld-ao12', '3x3multibld-ao12', 'diferencia-ao12-3x3multibld','3x3multibld')">
+            <label class="label-tiempo" id="3x3multibld-ao12">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-3x3multibld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3multibld-ao25" for="input2">ao25</label>
+            <button class="boton" id="boton-3x3multibld-ao25" onclick="modificartiempo('mod-3x3multibld-ao25', 'boton-3x3multibld-ao25', '3x3multibld-ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-3x3multibld-ao25" 
+            onkeypress="manejarenter(event, 'mod-3x3multibld-ao25', '3x3multibld-ao25', 'diferencia-ao25-3x3multibld','3x3multibld')">
+            <label class="label-tiempo" id="3x3multibld-ao25">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao25-3x3multibld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3multibld-ao50" for="input2">ao50</label>
+            <button class="boton" id="boton-3x3multibld-ao50" onclick="modificartiempo('mod-3x3multibld-ao50', 'boton-3x3multibld-ao50', '3x3multibld-ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-3x3multibld-ao50" 
+            onkeypress="manejarenter(event, 'mod-3x3multibld-ao50', '3x3multibld-ao50', 'diferencia-ao50-3x3multibld','3x3multibld')">
+            <label class="label-tiempo" id="3x3multibld-ao50">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-3x3multibld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3multibld-ao100" for="input2">ao100</label>
+            <button class="boton" id="boton-3x3multibld-ao100" onclick="modificartiempo('mod-3x3multibld-ao100', 'boton-3x3multibld-ao100', '3x3multibld-ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-3x3multibld-ao100" 
+            onkeypress="manejarenter(event, 'mod-3x3multibld-ao100', '3x3multibld-ao100', 'diferencia-ao100-3x3multibld','3x3multibld')">
+            <label class="label-tiempo" id="3x3multibld-ao100">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-3x3multibld">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('3x3multibld')">Todos</button>     
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('3x3multibld')">Modificar tiempo</button> 
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('3x3multibld', 'alerta-guardado', 'texto-alerta-guardado')">Guardar</button> 
+            </div>
+
+        </section>
+
+        <!--Sección 3x3 FMC-->
+        <section id="3x3fmc">
+
+            <h2>3x3 FMC</h2>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3fmc-single" for="input2">Single</label>
+            <button class="boton" id="boton-3x3fmc-single" onclick="modificartiempo('mod-3x3fmc-single', 'boton-3x3fmc-single', '3x3fmc-single')">Single</button>
+            <input 
+            type="text" 
+            id="mod-3x3fmc-single" 
+            onkeypress="manejarenter(event, 'mod-3x3fmc-single', '3x3fmc-single', 'diferencia-single-3x3fmc','3x3fmc')">
+            <label class="label-tiempo" id="3x3fmc-single">0,00</label>
+            <label class="label-diferencia" id="diferencia-single-3x3fmc">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3fmc-mo3" for="input2">mo3</label>
+            <button class="boton" id="boton-3x3fmc-mo3" onclick="modificartiempo('mod-3x3fmc-mo3', 'boton-3x3fmc-mo3', '3x3fmc-mo3')">mo3</button>
+            <input 
+            type="text" 
+            id="mod-3x3fmc-mo3" 
+            onkeypress="manejarenter(event, 'mod-3x3fmc-mo3', '3x3fmc-mo3', 'diferencia-mo3-3x3fmc','3x3fmc')">
+            <label class="label-tiempo" id="3x3fmc-mo3">0,00</label>
+            <label class="label-diferencia" id="diferencia-mo3-3x3fmc">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3fmc-ao5" for="input2">ao5</label>
+            <button class="boton" id="boton-3x3fmc-ao5" onclick="modificartiempo('mod-3x3fmc-ao5', 'boton-3x3fmc-ao5', '3x3fmc-ao5')">ao5</button>
+            <input 
+            type="text" 
+            id="mod-3x3fmc-ao5" 
+            onkeypress="manejarenter(event, 'mod-3x3fmc-ao5', '3x3fmc-ao5', 'diferencia-ao5-3x3fmc','3x3fmc')">
+            <label class="label-tiempo" id="3x3fmc-ao5">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao5-3x3fmc">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3fmc-ao12" for="input2">ao12</label>
+            <button class="boton" id="boton-3x3fmc-ao12" onclick="modificartiempo('mod-3x3fmc-ao12', 'boton-3x3fmc-ao12', '3x3fmc-ao12')">ao12</button>
+            <input 
+            type="text" 
+            id="mod-3x3fmc-ao12" 
+            onkeypress="manejarenter(event, 'mod-3x3fmc-ao12', '3x3fmc-ao12', 'diferencia-ao12-3x3fmc','3x3fmc')">
+            <label class="label-tiempo" id="3x3fmc-ao12">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao12-3x3fmc">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3fmc-ao25" for="input2">ao25</label>
+            <button class="boton" id="boton-3x3fmc-ao25" onclick="modificartiempo('mod-3x3fmc-ao25', 'boton-3x3fmc-ao25', '3x3fmc-ao25')">ao25</button>
+            <input 
+            type="text" 
+            id="mod-3x3fmc-ao25" 
+            onkeypress="manejarenter(event, 'mod-3x3fmc-ao25', '3x3fmc-ao25', 'diferencia-ao25-3x3fmc','3x3fmc')">
+            <label class="label-tiempo" id="3x3fmc-ao25">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao25-3x3fmc">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3fmc-ao50" for="input2">ao50</label>
+            <button class="boton" id="boton-3x3fmc-ao50" onclick="modificartiempo('mod-3x3fmc-ao50', 'boton-3x3fmc-ao50', '3x3fmc-ao50')">ao50</button>
+            <input 
+            type="text" 
+            id="mod-3x3fmc-ao50" 
+            onkeypress="manejarenter(event, 'mod-3x3fmc-ao50', '3x3fmc-ao50', 'diferencia-ao50-3x3fmc','3x3fmc')">
+            <label class="label-tiempo" id="3x3fmc-ao50">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao50-3x3fmc">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="fila-tiempo">
+            <label class="label-tipo" id="label-3x3fmc-ao100" for="input2">ao100</label>
+            <button class="boton" id="boton-3x3fmc-ao100" onclick="modificartiempo('mod-3x3fmc-ao100', 'boton-3x3fmc-ao100', '3x3fmc-ao100')">ao100</button>
+            <input 
+            type="text" 
+            id="mod-3x3fmc-ao100" 
+            onkeypress="manejarenter(event, 'mod-3x3fmc-ao100', '3x3fmc-ao100', 'diferencia-ao100-3x3fmc','3x3fmc')">
+            <label class="label-tiempo" id="3x3fmc-ao100">0,00</label>
+            <label class="label-diferencia" id="diferencia-ao100-3x3fmc">Diferencia</label>
+            </div>
+
+            <br>
+
+            <div class="opciones">
+                <button class="boton-todos" id="boton-todos" onclick="modificartodos('3x3fmc')">Todos</button>
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('3x3fmc')">Modificar tiempo</button> 
+                <button class="boton-guardar" id="boton-guardar" onclick="guardar('3x3fmc', 'alerta-guardado', 'texto-alerta-guardado')">Guardar</button> 
+            </div>
+
+        </section>
+
+    </div>
+
+    <!--Menu estado Categorias-->
+    <div class="menu-categorias">
+
+        <button class="boton-categorias" id="boton-categorias" onclick="menucategorias('categorias')">Mostrar/Ocultar Categoria</button>
+
+        <div class="categorias" style="display: none;" id="categorias">
+            <button class="categoria" id="categoria-2x2" onclick="modcategoria('2x2', 'categoria-2x2', 'estado-seccion-2x2', '2x2')">2x2 <p style="display: inline-block;" id="estado-seccion-2x2">✔</p></button>
+            <button class="categoria" id="categoria-3x3" onclick="modcategoria('3x3', 'categoria-3x3', 'estado-seccion-3x3', '3x3')">3x3 <p style="display: inline-block;" id="estado-seccion-3x3">✔</p></button>
+            <button class="categoria" id="categoria-4x4" onclick="modcategoria('4x4', 'categoria-4x4', 'estado-seccion-4x4', '4x4')">4x4 <p style="display: inline-block;" id="estado-seccion-4x4">✔</p></button>
+            <button class="categoria" id="categoria-5x5" onclick="modcategoria('5x5', 'categoria-5x5', 'estado-seccion-5x5','5x5')">5x5 <p style="display: inline-block;" id="estado-seccion-5x5">✔</p></button>
+            <button class="categoria" id="categoria-6x6" onclick="modcategoria('6x6', 'categoria-6x6', 'estado-seccion-6x6', '6x6')">6x6 <p style="display: inline-block;" id="estado-seccion-6x6">✔</p></button>
+            <button class="categoria" id="categoria-clock" onclick="modcategoria('clock', 'categoria-clock', 'estado-seccion-clock', 'clock')">clock <p style="display: inline-block;" id="estado-seccion-clock">✔</p></button>
+            <button class="categoria" id="categoria-3x3oh" onclick="modcategoria('3x3oh', 'categoria-3x3oh', 'estado-seccion-3x3oh', '3x3oh')">3x3 OH <p style="display: inline-block;" id="estado-seccion-3x3oh">✔</p></button>
+            <button class="categoria" id="categoria-pyraminx" onclick="modcategoria('pyraminx', 'categoria-pyraminx', 'estado-seccion-pyraminx', 'pyraminx')">Pyraminx <p style="display: inline-block;" id="estado-seccion-pyraminx">✔</p></button>
+            <button class="categoria" id="categoria-skewb" onclick="modcategoria('skewb', 'categoria-skewb', 'estado-seccion-skewb', 'skewb')">Skewb <p style="display: inline-block;" id="estado-seccion-skewb">✔</p></button>
+            <button class="categoria" id="categoria-megaminx" onclick="modcategoria('megaminx', 'categoria-megaminx', 'estado-seccion-megaminx', 'megaminx')">Megaminx <p style="display: inline-block;" id="estado-seccion-megaminx">✔</p></button>
+            <button class="categoria" id="categoria-square1" onclick="modcategoria('square', 'categoria-square1', 'estado-seccion-square1')">Square-1 <p style="display: inline-block;" id="estado-seccion-square1">✔</p></button>
+            <button class="categoria" id="categoria-clock" onclick="modcategoria('clock', 'categoria-clock', 'estado-seccion-clock', 'clock')">Clock <p style="display: inline-block;" id="estado-seccion-clock">✔</p></button>
+            <button class="categoria" id="categoria-3x3bld" onclick="modcategoria('3x3bld', 'categoria-3x3bld', 'estado-seccion-3x3bld')">3x3 BLD <p style="display: inline-block;" id="estado-seccion-3x3bld">✔</p></button>
+            <button class="categoria" id="categoria-4x4bld" onclick="modcategoria('4x4bld', 'categoria-4x4bld', 'estado-seccion-4x4bld')">4x4 BLD <p style="display: inline-block;" id="estado-seccion-4x4bld">✔</p></button>
+            <button class="categoria" id="categoria-5x5bld" onclick="modcategoria('5x5bld', 'categoria-5x5bld', 'estado-seccion-5x5bld', '5x5bld')">5X5 BLD <p style="display: inline-block;" id="estado-seccion-5x5bld">✔</p></button>
+            <button class="categoria" id="categoria-3x3multibld" onclick="modcategoria('3x3multibld', 'categoria-3x3multibld', 'estado-seccion-3x3multibld','3x3multibld')">3x3 Multi BLD <p style="display: inline-block;" id="estado-seccion-3x3multibld">✔</p></button>
+            <button class="categoria" id="categoria-3x3fmc" onclick="modcategoria('3x3fmc', 'categoria-3x3fmc', 'estado-seccion-3x3fmc','3x3fmc')">3X3 FMC <p style="display: inline-block;" id="estado-seccion-3x3fmc">✔</p></button>
+        </div>
+        <label for=""></label>
+
+        <!-- Modal personalizado para alertas -->
+
+        
+
+
+    </div>
+
+    <div class="alerta-guardado" id="alerta-guardado">
+        <h3 class="texto-alerta-guardado">Cambios Guardados en 3x3</h3>
+        <button class="boton-alerta-guardado" onclick="closeCustomAlert('alerta-guardado')">X</button>
+    </div>
+
+    <div class="alerta-letras" id="alerta-letras">
+        <div class="contenido-alerta-letras" id="contenido-alerta-letras">
+            <h3 class="texto-alerta-letras">Estas ingresando letras, por favor ingrese valores validos.<br>
+                Ejemplos:<br>
+                12345<br>
+                1:23,45<br>
+                123<br>
+                1,23
+            </h3>
+            <br>
+            <button class="boton-alerta-letras" onclick="closeCustomAlert('alerta-letras')">Aceptar</button>
+        </div>
+    </div>
+        
+    <script src="script.js"></script>
+</body>
+</html>

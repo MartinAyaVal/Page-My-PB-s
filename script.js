@@ -1,0 +1,381 @@
+function contieneLetras(inputid) {
+    const texto = inputid.value;
+    const regexLetras = /[a-zA-ZáéíóúÁÉÍÓÚñÑ]/;
+    return regexLetras.test(texto);
+}
+
+function contieneNumeros(inputid) {
+    const texto = inputid.value;
+    // Busca cualquier dígito (0-9)
+    return /\d/.test(texto);
+    
+}
+
+function manejarenter(event, inputId, labelId, diferenciaId, sectionId) {
+    if (event.key == 'Enter') {
+        const section = document.getElementById(sectionId);
+        const input = document.getElementById(inputId);
+        const valor = input.value.trim(); // Trim para eliminar espacios
+        const label = document.getElementById(labelId);
+
+
+        if (valor === ''){
+            alert("espacio vacio")
+        }
+        if (contieneLetras(input)) { // Pasar el objeto input, no el valor
+            mostrarAlertaPersonalizada(sectionId, 'alerta-letras', 'texto-alerta-letras');
+            input.value = '';
+        } else if (contieneNumeros(input)) { // Pasar el objeto input, no el valor
+            
+            // Convertir el valor actual del label a segundos
+            const valoranterior = numeroAsegundos(label.textContent) || 0;
+            
+            // Convertir el valor del input a segundos
+            const valorInput = numeroAsegundos(valor) || 0;
+            
+            console.log('Valor anterior:', valoranterior, 'Valor nuevo:', valorInput); // Debug
+            
+            // Actualizar el label con el nuevo valor en formato tiempo
+            label.textContent = formatoTiempo(valorInput);
+            
+            // Calcular la diferencia
+            calculardiferencia(valoranterior, valorInput, diferenciaId);
+            
+            // Limpiar el input
+            input.value = '';
+            
+            // Mostrar el botón de guardar
+            const botonGuardar = section.querySelector('.boton-guardar');
+            if (botonGuardar) {
+                botonGuardar.style.display = 'inline-block';
+            }
+        }
+    }
+}
+
+// Función para convertir un número a formato de tiempo
+function formatoTiempo(numero) {
+    // Si el número es negativo, manejamos el valor absoluto y añadimos el signo después
+    let esNegativo = numero < 0;
+    numero = Math.abs(numero);
+    
+    // Calcular minutos, segundos y centésimas
+    let minutos = Math.floor(numero / 60);
+    let segundos = Math.floor(numero % 60);
+    let centesimas = Math.round((numero % 1) * 100);
+    
+    // Asegurar que las centésimas estén entre 0 y 99
+    if (centesimas >= 100) {
+        segundos += Math.floor(centesimas / 100);
+        centesimas = centesimas % 100;
+    }
+    
+    let resultado = "";
+    
+    if (esNegativo) {
+        resultado += "-";
+    }
+    
+    if (minutos > 0) {
+        resultado += minutos + ":" + 
+                    (segundos < 10 ? "0" + segundos : segundos) + "," + 
+                    (centesimas < 10 ? "0" + centesimas : centesimas);
+    } else {
+        resultado += segundos + "," + 
+                    (centesimas < 10 ? "0" + centesimas : centesimas);
+    }
+    
+    return resultado;
+}
+
+// Función para convertir número ingresado a segundos (interpretación correcta)
+function numeroAsegundos(numeroStr) {
+    // Si está vacío, devolver 0
+    if (!numeroStr || numeroStr.trim() === '') return 0;
+    
+    // Verificar si ya es un formato de tiempo (contiene : o ,)
+    const tieneFormatoTiempo = /[:,]/.test(numeroStr);
+    
+    if (tieneFormatoTiempo) {
+        // Convertir formato de tiempo a segundos
+        return formatoTiempoASegundos(numeroStr);
+    } else {
+        // Es un número simple - interpretar según cantidad de dígitos
+        const num = parseFloat(numeroStr);
+        
+        if (num < 100) {
+            return num / 100; // 2 → 0.02 (centésimas)
+        } else if (num < 10000) {
+            return num / 100; // 123 → 1.23, 1234 → 12.34 (segundos.centésimas)
+        } else {
+            // Para números de 5+ dígitos: 12345 → 1:23.45
+            const minutos = Math.floor(num / 10000);
+            const resto = num % 10000;
+            const segundos = Math.floor(resto / 100);
+            const centesimas = resto % 100;
+            return minutos * 60 + segundos + centesimas / 100;
+        }
+    }
+}
+
+// Función para convertir formato de tiempo a segundos (CORREGIDA)
+function formatoTiempoASegundos(tiempoStr) {
+    // Si ya tiene el formato minutos:segundos,centésimas
+    if (tiempoStr.includes(':')) {
+        let partes = tiempoStr.split(':');
+        let minutos = parseFloat(partes[0]) || 0;
+        
+        // La segunda parte puede tener coma o punto
+        let segundosPart = partes[1].replace(',', '.');
+        let segundosCompletos = parseFloat(segundosPart) || 0;
+        
+        return minutos * 60 + segundosCompletos;
+    }
+    
+    // Si solo tiene segundos,centésimas (con coma)
+    if (tiempoStr.includes(',')) {
+        // Reemplazar coma por punto y convertir a número
+        return parseFloat(tiempoStr.replace(',', '.')) || 0;
+    }
+    
+    // Si solo tiene segundos.centésimas (con punto)
+    return parseFloat(tiempoStr) || 0;
+}
+
+// El resto de las funciones se mantienen igual...
+
+
+
+function calculardiferencia(valoranterior, valornuevo, diferenciaId) {
+    const diferencia = valornuevo - valoranterior;
+    const diferencialabel = document.getElementById(diferenciaId);
+    
+    // Mostrar la diferencia en formato tiempo
+    diferencialabel.textContent = (diferencia >= 0 ? '+' : '') + formatoTiempo(diferencia);
+    diferencialabel.style.color = diferencia < 0 ? 'green' : 'red';
+}
+
+
+function modificartiempo(inputId, buttonId) {
+
+    const input = document.getElementById(inputId);
+    const button = document.getElementById(buttonId);
+
+    if (input.style.display === 'none'){
+        input.style.display = 'inline-block';
+    }
+    else{
+        input.style.display = 'none';
+    }
+}
+
+function mostrarmenu(sectionId){
+
+    const section = document.getElementById(sectionId);
+    const labels = section.querySelectorAll('.label-tipo');
+    const botones = section.querySelectorAll('.boton');
+    const modificarBtn = section.querySelector('.boton-modificar');
+    const inputs = section.querySelectorAll('input[type="text"]');
+    
+    let botonesVisibles = false;
+
+    if (botones.length > 0) {
+        
+        const estilo = window.getComputedStyle(botones[0]);
+
+        botonesVisibles = estilo.display === 'block' || estilo.display === 'inline-block';
+    }
+    
+    if (!botonesVisibles) {
+
+        labels.forEach(label => {
+            label.style.display = 'none';
+        });
+        
+        botones.forEach(boton => {
+            boton.style.display = 'inline-block';
+        });
+        
+        section.querySelector('.boton-todos').style.display = 'inline-block';
+
+
+        
+        if (modificarBtn) {
+            modificarBtn.textContent = 'Cancelar';
+            modificarBtn.style.backgroundColor = '#800600ff';
+            modificarBtn.style.boxShadow = '0 0 10px #800600ff';
+        }
+
+    } else {
+
+        labels.forEach(label => {
+            label.style.display = 'inline-block';
+        });
+        
+        botones.forEach(boton => {
+            boton.style.display = 'none';
+        });
+
+        inputs.forEach(input => {
+            input.style.display = 'none';
+        });
+        
+        section.querySelector('.boton-todos').style.display = 'none';
+
+        section.querySelector('.boton-guardar').style.display = 'none';
+        
+        if (modificarBtn) {
+            modificarBtn.textContent = 'Modificar Tiempo';
+            modificarBtn.style.backgroundColor = '#000011';
+            modificarBtn.style.boxShadow = '0 0 10px #464646b3';
+        }
+
+    }
+}
+
+function modificartodos(sectionId) {
+
+    const section = document.getElementById(sectionId);
+    const inputs = section.querySelectorAll('input[type="text"]');
+    const botonTodos = section.querySelector('.boton-todos');
+    
+
+    let todosVisibles = true;
+    
+    inputs.forEach(input => {
+        const estilo = window.getComputedStyle(input);
+        if (estilo.display === 'none') {
+            todosVisibles = false;
+        }
+    });
+    
+    if (todosVisibles) {
+
+        inputs.forEach(input => {
+            input.style.display = 'none';
+        });
+
+        botonTodos.textContent = 'Todos';
+
+    } else {
+
+        inputs.forEach(input => {
+            input.style.display = 'inline-block';
+        });
+
+        botonTodos.textContent = 'Ocultar';
+    }
+}
+
+function mostrarAlertaPersonalizada(section, alertaId, textoalertaId) {
+    const alerta = document.getElementById(alertaId);
+    const texto = document.getElementById(textoalertaId);
+
+    alerta.style.display = 'flex';
+    void alerta.offsetWidth; // Forzar el reflow para que la animación funcione
+    alerta.classList.add('mostrar');
+    
+    texto.textContent = `Cambios Guardados en ${section}`;
+    texto.style.display = 'inline-block';
+    texto.style.color = '#00ff15fa';
+    texto.style.margin = '18px 10px 20px auto';
+    texto.style.fontSize = '13px';
+
+    // Configurar para que desaparezca después de 5 segundos
+    setTimeout(() => {
+        alerta.classList.remove('mostrar');
+        // Esperar a que termine la animación antes de ocultar completamente
+        setTimeout(() => {
+            alerta.style.display = 'none';
+        }, 500); // 500ms = duración de la animación
+    }, 5000); // 5000ms = 5 segundos
+}
+
+
+
+function closeCustomAlert(alertaId) {
+    const alerta = document.getElementById(alertaId);
+    alerta.classList.remove('mostrar');
+    
+    setTimeout(() => {
+        alerta.style.display = 'none';
+    }, 500); // Esperar a que termine la animación
+}
+
+document.getElementById('alerta-letras').addEventListener('click', function(e) {
+    if (e.target === this) {
+        closeCustomAlert('alerta-letras');
+    }
+});
+
+function guardar(sectionId, alertaId, textoAlertaId) {
+    const section = document.getElementById(sectionId);
+    const inputs = section.querySelectorAll('input[type="text"]');
+    const botones = section.querySelectorAll('.boton');
+    const labels = section.querySelectorAll('.label-tipo');
+
+    botones.forEach(boton => {
+        boton.style.display = 'none';
+    });
+    labels.forEach(label => {
+        label.style.display = 'inline-block';
+    });
+    inputs.forEach(input => {
+        input.style.display = 'none';
+    });
+
+    // Resetear botones de la sección
+    section.querySelector('.boton-todos').style.display = 'none';
+    section.querySelector('.boton-todos').textContent = 'Todos';
+    section.querySelector('.boton-guardar').style.display = 'none';
+    section.querySelector('.boton-modificar').textContent = 'Modificar tiempo';
+    section.querySelector('.boton-modificar').style.backgroundColor = '#000011';
+    section.querySelector('.boton-modificar').style.boxShadow = '0 0 10px #464646b3';
+
+    mostrarAlertaPersonalizada(sectionId , alertaId, textoAlertaId);
+}
+
+function menucategorias(categoriaid) {
+
+    const categorias = document.getElementById(categoriaid);
+
+    if (categorias.style.display === 'none') {
+        categorias.style.display = 'inline-block';
+        document.getElementById('boton-categorias').textContent = 'Guardar Categorias';
+    } else {
+        categorias.style.display = 'none';
+        document.getElementById('boton-categorias').textContent = 'Mostrar/Ocultar Categoria';
+    }
+
+    // Desplazar al fondo de la página después de cambiar la visibilidad
+    setTimeout(() => {
+        window.scrollTo({
+            top: document.body.scrollHeight,
+            behavior: 'smooth' // Desplazamiento suave
+        });
+    }, 100); // Pequeño retraso para asegurar que el DOM se actualice
+}
+
+function modcategoria(categoriaid, botonId, estadoid) {
+    const categoria = document.getElementById(categoriaid);
+    const boton = document.getElementById(botonId);
+    const estado = document.getElementById(estadoid);
+
+    // Desplazar al fondo de la página después de cambiar la visibilidad
+    setTimeout(() => {
+        window.scrollTo({
+            top: document.body.scrollHeight,
+            behavior: 'smooth' // Desplazamiento suave
+        });
+    }, 100); // Pequeño retraso para asegurar que el DOM se actualice
+
+    if(categoria.style.display === 'block'){
+        categoria.style.display = 'none';
+        estado.textContent = 'X';
+        boton.style.color = '#ff0000ff';
+    } else {
+        categoria.style.display = 'block';
+        estado.textContent = '✔';
+        boton.style.color = '#00ff15ff';
+    }
+}
