@@ -16,7 +16,8 @@ function manejarenter(event, inputId, labelId, diferenciaId, sectionId, alertava
     if (event.key == 'Enter') {
         const section = document.getElementById(sectionId);
         const input = document.getElementById(inputId);
-        const valor = input.value.trim(); // Trim para eliminar espacios
+        const valornum = input.value.trim(); // Trim para eliminar espacios
+        const valor = valornum.replace('.', ',');
         const label = document.getElementById(labelId);
 
 
@@ -47,9 +48,56 @@ function manejarenter(event, inputId, labelId, diferenciaId, sectionId, alertava
             
             // Mostrar el botón de guardar
             const botonGuardar = section.querySelector('.boton-guardar');
-            if (botonGuardar) {
-                botonGuardar.style.display = 'inline-block';
-            }
+            botonGuardar.style.display = 'inline-block';
+        }
+    }
+}
+
+
+function manejarenterFMC(event, inputId, labelId, diferenciaId, sectionId, alertavacioId) {
+    if (event.key == 'Enter') {
+        const section = document.getElementById(sectionId);
+        const input = document.getElementById(inputId);
+        const valornum = input.value.trim(); // Trim para eliminar espacios
+        const valor = valornum.replace(',', '.');
+        const label = document.getElementById(labelId);
+
+        if (valor === ''){
+            mostrarAlertaVacio(alertavacioId)
+        }
+        if (contieneLetras(input)) { // Pasar el objeto input, no el valor
+            mostrarAlertaLetras('alerta-letras');
+            input.value = '';
+        } else if (contieneNumeros(input)) { // Pasar el objeto input, no el valor
+
+            // Convertir el valor actual del label a segundos
+            const valoranterior = label.textContent || 0;
+            
+            // Convertir el valor del input a segundos
+            const valornuevo = valor || 0;
+            
+            console.log('Valor anterior:', valornuevo, 'Valor nuevo:', valornuevo); // Debug
+            
+            
+            // Actualizar el label con el nuevo valor en formato tiempo
+            label.textContent = valor;
+            
+            // Calcular la diferencia
+            const diferencia = valornuevo - valoranterior;
+            const diferencialabel = document.getElementById(diferenciaId);
+
+            console.log('Diferencia:', diferencia)
+            
+            // Mostrar la diferencia en formato tiempo
+            diferencialabel.textContent = diferencia >= 0 ? '+' + diferencia.toFixed(1): diferencia.toFixed(1);
+            diferencialabel.style.color = diferencia < 0 ? 'green' : 'red';
+            
+            // Limpiar el input
+            input.value = label.textContent
+            
+            // Mostrar el botón de guardar
+            const botonGuardar = section.querySelector('.boton-guardar');
+            botonGuardar.style.display = 'inline-block';
         }
     }
 }
@@ -150,6 +198,8 @@ function formatoTiempoASegundos(tiempoStr) {
 function calculardiferencia(valoranterior, valornuevo, diferenciaId) {
     const diferencia = valornuevo - valoranterior;
     const diferencialabel = document.getElementById(diferenciaId);
+
+    console.log('Diferencia:', diferencia)
     
     // Mostrar la diferencia en formato tiempo
     diferencialabel.textContent = (diferencia >= 0 ? '+' : '') + formatoTiempo(diferencia);
