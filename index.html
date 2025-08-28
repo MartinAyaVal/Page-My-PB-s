@@ -1579,99 +1579,46 @@
             <h2>3x3 Multi BLD</h2>
 
             <div class="fila-tiempo">
-            <label class="label-tipo" id="label-3x3multibld-single" for="input2">Single</label>
-            <button class="boton-tipo" title="Abrir/Cerrar Editor" id="boton-3x3multibld-single" onclick="modificartiempo('mod-3x3multibld-single', '3x3multibld-single')">Single</button>
-            <input 
-            type="text" 
-            id="mod-3x3multibld-single" 
-            onkeypress="manejarenter(event, 'mod-3x3multibld-single', '3x3multibld-single', 'diferencia-single-3x3multibld','3x3 Multi BLD', 'alerta-vacio')">
-            <label class="label-tiempo" id="3x3multibld-single">0,00</label>
-            <label class="label-diferencia" id="diferencia-single-3x3multibld">Diferencia</label>
+
+                <label class="label-tipo" id="label-3x3multibld-single" for="input2">Cantidad</label>
+
+                <div class="label-cantidad-multi">
+
+                    <label class="label-cantidad" id="3x3multibld-cantidad">00</label>
+                    <label class="label-cantidad" id="3x3multibld-cantidad">/</label>
+                    <label class="label-cantidad" id="3x3multibld-cantidad">00</label>
+
+                </div>
+
+                <div class="input-cantidad-multi">
+                    
+                    <input type="number" id="mod-3x3multibld-single" 
+                    onkeypress="manejarenterMulti(event, 'mod-3x3multibld-single', '3x3multibld-single', 'diferencia-single-3x3multibld','3x3 Multi BLD', 'alerta-vacio')">
+                    <label class="label-cantidad" id="3x3multibld-cantidad">/</label>
+                    <input type="number" id="mod-3x3multibld-single" onkeypress="manejarenterMulti(event, 'mod-3x3multibld-single', '3x3multibld-single', 'diferencia-single-3x3multibld','3x3 Multi BLD', 'alerta-vacio')">
+
+                </div>
+
+                <label class="label-diferencia" id="diferencia-single-3x3multibld">Porcentaje</label>
+
             </div>
 
             <br>
 
             <div class="fila-tiempo">
-            <label class="label-tipo" id="label-3x3multibld-mo3" for="input2">mo3</label>
-            <button class="boton-tipo" title="Abrir/Cerrar Editor" id="boton-3x3multibld-mo3" onclick="modificartiempo('mod-3x3multibld-mo3', '3x3multibld-mo3', 'boton-3x3multibld-mo3')">mo3</button>
-            <input 
-            type="text" 
-            id="mod-3x3multibld-mo3" 
-            onkeypress="manejarenter(event, 'mod-3x3multibld-mo3', '3x3multibld-mo3', 'diferencia-mo3-3x3multibld','3x3 Multi BLD', 'alerta-vacio')">
-            <label class="label-tiempo" id="3x3multibld-mo3">0,00</label>
-            <label class="label-diferencia" id="diferencia-mo3-3x3multibld">Diferencia</label>
+
+                <label class="label-tipo" id="label-3x3multibld-single" for="input2">Tiempo</label>
+                <input 
+                type="text" 
+                id="mod-3x3multibld-single" 
+                onkeypress="manejarenterMulti(event, 'mod-3x3multibld-single', '3x3multibld-single', 'diferencia-single-3x3multibld','3x3 Multi BLD', 'alerta-vacio')">
+                <label class="label-tiempo-multi" id="3x3multibld-mo3">0,00</label>
+                <label class="label-diferencia" id="diferencia-single-3x3multibld">Diferencia</label>
+                
             </div>
-
-            <br>
-
-            <div class="fila-tiempo">
-            <label class="label-tipo" id="label-3x3multibld-ao5" for="input2">ao5</label>
-            <button class="boton-tipo" title="Abrir/Cerrar Editor" id="boton-3x3multibld-ao5" onclick="modificartiempo('mod-3x3multibld-ao5', '3x3multibld-ao5', 'boton-3x3multibld-ao5')">ao5</button>
-            <input 
-            type="text" 
-            id="mod-3x3multibld-ao5" 
-            onkeypress="manejarenter(event, 'mod-3x3multibld-ao5', '3x3multibld-ao5', 'diferencia-ao5-3x3multibld','3x3 Multi BLD', 'alerta-vacio')">
-            <label class="label-tiempo" id="3x3multibld-ao5">0,00</label>
-            <label class="label-diferencia" id="diferencia-ao5-3x3multibld">Diferencia</label>
-            </div>
-
-            <br>
-
-            <div class="fila-tiempo">
-            <label class="label-tipo" id="label-3x3multibld-ao12" for="input2">ao12</label>
-            <button class="boton-tipo" title="Abrir/Cerrar Editor" id="boton-3x3multibld-ao12" onclick="modificartiempo('mod-3x3multibld-ao12', '3x3multibld-ao12', 'boton-3x3multibld-ao12')">ao12</button>
-            <input 
-            type="text" 
-            id="mod-3x3multibld-ao12" 
-            onkeypress="manejarenter(event, 'mod-3x3multibld-ao12', '3x3multibld-ao12', 'diferencia-ao12-3x3multibld','3x3 Multi BLD', 'alerta-vacio')">
-            <label class="label-tiempo" id="3x3multibld-ao12">0,00</label>
-            <label class="label-diferencia" id="diferencia-ao12-3x3multibld">Diferencia</label>
-            </div>
-
-            <br>
-
-            <div class="fila-tiempo">
-            <label class="label-tipo" id="label-3x3multibld-ao25" for="input2">ao25</label>
-            <button class="boton-tipo" title="Abrir/Cerrar Editor" id="boton-3x3multibld-ao25" onclick="modificartiempo('mod-3x3multibld-ao25', '3x3multibld-ao25', 'boton-3x3multibld-ao25')">ao25</button>
-            <input 
-            type="text" 
-            id="mod-3x3multibld-ao25" 
-            onkeypress="manejarenter(event, 'mod-3x3multibld-ao25', '3x3multibld-ao25', 'diferencia-ao25-3x3multibld','3x3 Multi BLD', 'alerta-vacio')">
-            <label class="label-tiempo" id="3x3multibld-ao25">0,00</label>
-            <label class="label-diferencia" id="diferencia-ao25-3x3multibld">Diferencia</label>
-            </div>
-
-            <br>
-
-            <div class="fila-tiempo">
-            <label class="label-tipo" id="label-3x3multibld-ao50" for="input2">ao50</label>
-            <button class="boton-tipo" title="Abrir/Cerrar Editor" id="boton-3x3multibld-ao50" onclick="modificartiempo('mod-3x3multibld-ao50', '3x3multibld-ao50', 'boton-3x3multibld-ao50' )">ao50</button>
-            <input 
-            type="text" 
-            id="mod-3x3multibld-ao50" 
-            onkeypress="manejarenter(event, 'mod-3x3multibld-ao50', '3x3multibld-ao50', 'diferencia-ao50-3x3multibld','3x3 Multi BLD', 'alerta-vacio')">
-            <label class="label-tiempo" id="3x3multibld-ao50">0,00</label>
-            <label class="label-diferencia" id="diferencia-ao50-3x3multibld">Diferencia</label>
-            </div>
-
-            <br>
-
-            <div class="fila-tiempo">
-            <label class="label-tipo" id="label-3x3multibld-ao100" for="input2">ao100</label>
-            <button class="boton-tipo" title="Abrir/Cerrar Editor" id="boton-3x3multibld-ao100" onclick="modificartiempo('mod-3x3multibld-ao100', '3x3multibld-ao100', 'boton-3x3multibld-ao100')">ao100</button>
-            <input 
-            type="text" 
-            id="mod-3x3multibld-ao100" 
-            onkeypress="manejarenter(event, 'mod-3x3multibld-ao100', '3x3multibld-ao100', 'diferencia-ao100-3x3multibld','3x3 Multi BLD', 'alerta-vacio')">
-            <label class="label-tiempo" id="3x3multibld-ao100">0,00</label>
-            <label class="label-diferencia" id="diferencia-ao100-3x3multibld">Diferencia</label>
-            </div>
-
-            <br>
 
             <div class="opciones">
-                <button class="boton-todos" id="boton-todos" onclick="modificartodos('3x3 Multi BLD')">Todos</button>     
-                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenu('3x3 Multi BLD')">Modificar tiempo</button> 
+                <button class="boton-modificar" id="modificar-tiempo" onclick="mostrarmenuMulti('3x3 Multi BLD')">Modificar tiempo</button> 
                 <button class="boton-guardar" id="boton-guardar" onclick="guardar('3x3 Multi BLD', 'alerta-guardado-3x3multibld', 'texto-alerta-guardado-3x3multibld')">Guardar</button> 
             </div>
 

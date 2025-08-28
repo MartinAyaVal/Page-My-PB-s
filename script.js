@@ -53,6 +53,47 @@ function manejarenter(event, inputId, labelId, diferenciaId, sectionId, alertava
     }
 }
 
+function manejarenterMulti(event, inputId, labelId, diferenciaId, sectionId, alertavacioId) {
+    if (event.key == 'Enter') {
+        const section = document.getElementById(sectionId);
+        const input = document.getElementById(inputId);
+        const valornum = input.value.trim(); // Trim para eliminar espacios
+        const valor = valornum.replace('.', ',');
+        const label = document.getElementById(labelId);
+
+
+        if (valor === ''){
+            mostrarAlertaVacio(alertavacioId)
+        }
+        if (contieneLetras(input)) { // Pasar el objeto input, no el valor
+            mostrarAlertaLetras('alerta-letras');
+            input.value = '';
+        } else if (contieneNumeros(input)) { // Pasar el objeto input, no el valor
+            
+            // Convertir el valor actual del label a segundos
+            const valoranterior = numeroAsegundos(label.textContent) || 0;
+            
+            // Convertir el valor del input a segundos
+            const valorInput = numeroAsegundos(valor) || 0;
+            
+            console.log('Valor anterior:', valoranterior, 'Valor nuevo:', valorInput); // Debug
+            
+            // Actualizar el label con el nuevo valor en formato tiempo
+            label.textContent = formatoTiempo(valorInput);
+            
+            // Calcular la diferencia
+            calculardiferencia(valoranterior, valorInput, diferenciaId);
+            
+            // Limpiar el input
+            input.value = label.textContent
+            
+            // Mostrar el botón de guardar
+            const botonGuardar = section.querySelector('.boton-guardar');
+            botonGuardar.style.display = 'inline-block';
+        }
+    }
+}
+
 
 function manejarenterFMC(event, inputId, labelId, diferenciaId, sectionId, alertavacioId) {
     if (event.key == 'Enter') {
@@ -207,17 +248,35 @@ function calculardiferencia(valoranterior, valornuevo, diferenciaId) {
 }
 
 
-function modificartiempo(inputId, labelId, botonId, sectionIs) {
+function modificartiempo(inputId, labelId) {
 
     const input = document.getElementById(inputId);
     const label = document.getElementById(labelId);
-
     const estiloInput = window.getComputedStyle(input);
 
     if (estiloInput.display === 'none'){
         input.style.display = 'inline-block';
         input.value = label.textContent
         label.style.display = 'none';
+        input.select();
+    }
+    else{
+        label.style.display = 'inline-block';
+        input.style.display = 'none';
+    }
+}
+
+function modificartiempoMulti(inputCantidad, InputTiempo, labelCantidad, labelTiempo) {
+
+    const input = document.getElementById(inputId);
+    const label = document.getElementById(labelId);
+    const estiloInput = window.getComputedStyle(input);
+
+    if (estiloInput.display === 'none'){
+        input.style.display = 'inline-block';
+        input.value = label.textContent
+        label.style.display = 'none';
+        input.select();
     }
     else{
         label.style.display = 'inline-block';
@@ -228,7 +287,7 @@ function modificartiempo(inputId, labelId, botonId, sectionIs) {
 function mostrarmenu(sectionId){
 
     const section = document.getElementById(sectionId);
-    const labeltipo = section.querySelectorAll('.label-tipo');
+    const labelCantidad = section.querySelectorAll('.label-tipo');
     const labeltiempo = section.querySelectorAll('.label-tiempo');
     const botones = section.querySelectorAll('.boton-tipo');
     const modificarBtn = section.querySelector('.boton-modificar');
@@ -245,7 +304,7 @@ function mostrarmenu(sectionId){
     
     if (!botonesVisibles) {
 
-        labeltipo.forEach(label => {
+        labelCantidad.forEach(label => {
             label.style.display = 'none';
         });
         
@@ -265,7 +324,7 @@ function mostrarmenu(sectionId){
 
     } else {
 
-        labeltipo.forEach(label => {
+        labelCantidad.forEach(label => {
             label.style.display = 'inline-block';
         });
 
@@ -282,6 +341,79 @@ function mostrarmenu(sectionId){
         });
         
         section.querySelector('.boton-todos').style.display = 'none';
+
+        section.querySelector('.boton-guardar').style.display = 'none';
+        
+        if (modificarBtn) {
+            modificarBtn.textContent = 'Modificar Tiempo';
+            modificarBtn.style.backgroundColor = '#000011';
+            modificarBtn.style.boxShadow = '0 0 10px #464646b3';
+        }
+
+    }
+}
+
+function mostrarmenuMulti(sectionId){
+
+    const section = document.getElementById(sectionId);
+    const labelCantidad = section.querySelectorAll('.label-cantidad-multi');
+    const labeltiempo = section.querySelectorAll('.label-tiempo-multi');
+    const modificarBtn = section.querySelector('.boton-modificar');
+    const inputsCantidad = section.querySelectorAll('.input-cantidad-multi');
+    const inputsTiempo = section.querySelectorAll('input[type="text"]');
+
+    let botonesVisibles = false;
+
+    if (inputsTiempo.length > 0) {
+        
+        const estilo = window.getComputedStyle(inputsTiempo[0]);
+
+        botonesVisibles = estilo.display === 'block' || estilo.display === 'inline-block';
+    }
+    
+    
+    if (!botonesVisibles) {
+
+        labelCantidad.forEach(label => {
+            label.style.display = 'none';
+        });
+
+        labeltiempo.forEach(label => {
+            label.style.display = 'none';
+        });
+        
+        inputsTiempo.forEach(boton => {
+            boton.style.display = 'inline-block';
+        });
+
+        inputsCantidad.forEach(boton => {
+            boton.style.display = 'flex';
+        });
+        
+        
+        if (modificarBtn) {
+            modificarBtn.textContent = 'Cancelar';
+            modificarBtn.style.backgroundColor = '#800600ff';
+            modificarBtn.style.boxShadow = '0 0 10px #800600ff';
+        }
+
+    } else {
+
+        labelCantidad.forEach(label => {
+            label.style.display = 'flex';
+        });
+
+        labeltiempo.forEach(label => {
+            label.style.display = 'inline-block';
+        });
+
+        inputsTiempo.forEach(input => {
+            input.style.display = 'none';
+        });
+        
+        inputsCantidad.forEach(boton => {
+            boton.style.display = 'none';
+        });
 
         section.querySelector('.boton-guardar').style.display = 'none';
         
@@ -328,7 +460,7 @@ function modificartodos(sectionId) {
         inputs.forEach((input, index) => {
             input.style.display = 'inline-block';
             const labelValue = labels[index].textContent;
-            input.value = labelValue;
+            input.value = labelValue; 
         });
 
         labels.forEach(label => {
@@ -404,13 +536,13 @@ function guardar(sectionId, alertaId, textoAlertaId) {
     const section = document.getElementById(sectionId);
     const inputs = section.querySelectorAll('input[type="text"]');
     const botones = section.querySelectorAll('.boton-tipo');
-    const labeltipo = section.querySelectorAll('.label-tipo');
+    const labelCantidad = section.querySelectorAll('.label-tipo');
     const labeltiempo = section.querySelectorAll('.label-tiempo');
 
     botones.forEach(boton => {
         boton.style.display = 'none';
     });
-    labeltipo.forEach(label => {
+    labelCantidad.forEach(label => {
         label.style.display = 'inline-block';
     });
     labeltiempo.forEach(label => {
