@@ -53,48 +53,6 @@ function manejarenter(event, inputId, labelId, diferenciaId, sectionId, alertava
     }
 }
 
-function manejarenterMulti(event, inputId, labelId, diferenciaId, sectionId, alertavacioId) {
-    if (event.key == 'Enter') {
-        const section = document.getElementById(sectionId);
-        const input = document.getElementById(inputId);
-        const valornum = input.value.trim(); // Trim para eliminar espacios
-        const valor = valornum.replace('.', ',');
-        const label = document.getElementById(labelId);
-
-
-        if (valor === ''){
-            mostrarAlertaVacio(alertavacioId)
-        }
-        if (contieneLetras(input)) { // Pasar el objeto input, no el valor
-            mostrarAlertaLetras('alerta-letras');
-            input.value = '';
-        } else if (contieneNumeros(input)) { // Pasar el objeto input, no el valor
-            
-            // Convertir el valor actual del label a segundos
-            const valoranterior = numeroAsegundos(label.textContent) || 0;
-            
-            // Convertir el valor del input a segundos
-            const valorInput = numeroAsegundos(valor) || 0;
-            
-            console.log('Valor anterior:', valoranterior, 'Valor nuevo:', valorInput); // Debug
-            
-            // Actualizar el label con el nuevo valor en formato tiempo
-            label.textContent = formatoTiempo(valorInput);
-            
-            // Calcular la diferencia
-            calculardiferencia(valoranterior, valorInput, diferenciaId);
-            
-            // Limpiar el input
-            input.value = label.textContent
-            
-            // Mostrar el botón de guardar
-            const botonGuardar = section.querySelector('.boton-guardar');
-            botonGuardar.style.display = 'inline-block';
-        }
-    }
-}
-
-
 function manejarenterFMC(event, inputId, labelId, diferenciaId, sectionId, alertavacioId) {
     if (event.key == 'Enter') {
         const section = document.getElementById(sectionId);
@@ -356,39 +314,16 @@ function mostrarmenu(sectionId){
 function mostrarmenuMulti(sectionId){
 
     const section = document.getElementById(sectionId);
-    const labelCantidad = section.querySelectorAll('.label-cantidad-multi');
-    const labeltiempo = section.querySelectorAll('.label-tiempo-multi');
     const modificarBtn = section.querySelector('.boton-modificar');
-    const inputsCantidad = section.querySelectorAll('.input-cantidad-multi');
-    const inputsTiempo = section.querySelectorAll('input[type="text"]');
+    const label1 = section.querySelector('.label-cantidad1');
+    const input1 = section.querySelector('.input-cantidad1');
 
-    let botonesVisibles = false;
+    if (modificarBtn.textContent === "Modificar tiempo") {
 
-    if (inputsTiempo.length > 0) {
-        
-        const estilo = window.getComputedStyle(inputsTiempo[0]);
-
-        botonesVisibles = estilo.display === 'block' || estilo.display === 'inline-block';
-    }
-    
-    
-    if (!botonesVisibles) {
-
-        labelCantidad.forEach(label => {
-            label.style.display = 'none';
-        });
-
-        labeltiempo.forEach(label => {
-            label.style.display = 'none';
-        });
-        
-        inputsTiempo.forEach(boton => {
-            boton.style.display = 'inline-block';
-        });
-
-        inputsCantidad.forEach(boton => {
-            boton.style.display = 'flex';
-        });
+        label1.style.display = 'none';
+        input1.style.display = 'inline-block';
+        input1.value = label1.textContent;
+        input1.select();
         
         
         if (modificarBtn) {
@@ -399,30 +334,100 @@ function mostrarmenuMulti(sectionId){
 
     } else {
 
-        labelCantidad.forEach(label => {
+        const inputs = section.querySelectorAll('input');
+        const labels = section.querySelectorAll('label');
+    
+        labels.forEach(label => {
             label.style.display = 'flex';
         });
 
-        labeltiempo.forEach(label => {
-            label.style.display = 'inline-block';
-        });
-
-        inputsTiempo.forEach(input => {
+        inputs.forEach(input => {
             input.style.display = 'none';
-        });
-        
-        inputsCantidad.forEach(boton => {
-            boton.style.display = 'none';
         });
 
         section.querySelector('.boton-guardar').style.display = 'none';
         
         if (modificarBtn) {
-            modificarBtn.textContent = 'Modificar Tiempo';
+            modificarBtn.textContent = 'Modificar tiempo';
             modificarBtn.style.backgroundColor = '#000011';
             modificarBtn.style.boxShadow = '0 0 10px #464646b3';
         }
 
+    }
+}
+
+function manejarenterMulti1(event, sectionId, alertavacioId) {
+    if (event.key == 'Enter') {
+
+        const section = document.getElementById(sectionId);
+        const label1 = section.querySelector('.label-cantidad1');
+        const label2 = section.querySelector('.label-cantidad2');
+        const input1 = section.querySelector('.input-cantidad1');
+        const input2 = section.querySelector('.input-cantidad2');
+        const valornum = input1.value.trim(); // Trim para eliminar espacios
+        const valor = valornum.replace('.', ',');
+
+        if (valor === ''){
+            mostrarAlertaVacio(alertavacioId)
+        }
+        if (contieneLetras(input1)) { 
+            mostrarAlertaLetras('alerta-letras');
+            input1.value = '';
+        } else if (contieneNumeros(input1)) { 
+            label1.style.display = 'inline-block';
+            input1.style.display = 'none';
+            label2.style.display = 'none';
+            input2.style.display = 'inline-block';
+            label1.textContent = input1.value
+            input2.select();
+        }
+    }
+}
+
+function manejarenterMulti2(event, sectionId, alertavacioId, alertacantidadId) {
+    if (event.key == 'Enter') {
+
+        const section = document.getElementById(sectionId);
+        const label2 = section.querySelector('.label-cantidad2');
+        const input2 = section.querySelector('.input-cantidad2');
+        const label3 = section.querySelector('.label-tiempo-multi');
+        const input3 = section.querySelector('.input-cantidad3');
+        const valornum = input2.value.trim(); // Trim para eliminar espacios
+        const valor = valornum.replace('.', ',');
+
+        if (valor === ''){
+            mostrarAlertaVacio(alertavacioId)
+        }
+        if (contieneLetras(input2)) { 
+            mostrarAlertaLetras('alerta-letras');
+            input2.value = '';
+        } else if (contieneNumeros(input2)) { 
+
+            const label1 = section.querySelector('.label-cantidad1');
+            const input1 = section.querySelector('.input-cantidad1');
+            const labelporcentaje = section.querySelector('.label-porcentaje')
+            const resueltos = parseFloat(input1.value || 0);
+            const total = parseFloat(input2.value) || 0;
+
+            console.log("Numero de Cubos resueltos: " + resueltos + ". Numero total de Cubos: " + total)
+
+            if (resueltos > total){
+                mostrarAlertaMulti(alertacantidadId)
+            } else {
+                const porcentaje = (resueltos / total) * 100;
+                console.log(porcentaje)
+
+                labelporcentaje.textContent = "%" + porcentaje.toFixed(1);
+                labelporcentaje.style.color = 'yellow';
+
+                label2.style.display = 'inline-block';
+                input2.style.display = 'none';
+                label3.style.display = 'none';
+                input3.style.display = 'inline-block';
+                label2.textContent = input2.value
+                input3.select();
+            }
+        }
     }
 }
 
@@ -494,6 +499,14 @@ function mostrarAlertaGuardar(alertaId, textoalertaId) {
 }
 
 function mostrarAlertaLetras(alertaId){
+    const alerta = document.getElementById(alertaId);
+
+    alerta.style.display = 'flex';
+    void alerta.offsetWidth; 
+    alerta.classList.add('mostrar');
+}
+
+function mostrarAlertaMulti(alertaId){
     const alerta = document.getElementById(alertaId);
 
     alerta.style.display = 'flex';

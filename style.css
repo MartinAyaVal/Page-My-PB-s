@@ -216,11 +216,12 @@ h2 {
 
 .label-cantidad-multi{
     display: flex;
+    text-align: center;
     gap: 5px;
 }
 
 .input-cantidad-multi{
-    display:none;
+    display: none;
     gap: 5px;
 }
 
@@ -230,10 +231,50 @@ h2 {
     display: inline-block
 }
 
-.label-tiempo-multi{
+.label-cantidad1 {
     font-size: 12px;
     text-align: right;
-    display: inline-block
+    display: inline-block;
+}
+.label-cantidad2 {
+    font-size: 12px;
+    text-align: right;
+    display: inline-block;
+}
+.input-cantidad1 {
+    font-family: consolas;
+    font-size: 12px;
+    text-align: center;
+    display: none;
+    background-color: #000011;
+    color: #ffffff;
+    border: none;
+    border-radius: 3px;
+    width: 20px;
+    padding: 0;
+    margin: auto 0 auto 0;
+    box-shadow: 0 0 10px #464646b3;
+}
+
+.input-cantidad2 {
+    font-family: consolas;
+    font-size: 12px;
+    text-align: center;
+    display: none;
+    background-color: #000011;
+    color: #ffffff;
+    border: none;
+    border-radius: 3px;
+    width: 20px;
+    padding: 0;
+    margin: auto 0 auto 0;
+    box-shadow: 0 0 10px #464646b3;
+}
+
+.label-tiempo-multi{
+    font-size: 12px;
+    text-align: center;
+    display: flex;
 }
 
 .label-diferencia {
@@ -242,6 +283,13 @@ h2 {
     display: inline-block;
     text-align: right;
 
+}
+
+.label-porcentaje {
+    font-size: 12px;
+    width: 60px;
+    display: inline-block;
+    text-align: right;
 }
 
 input[type="text"] {
@@ -254,21 +302,6 @@ input[type="text"] {
     border: none;
     border-radius: 3px;
     width: 65px;
-    padding: 0;
-    margin: auto 0 auto 0;
-    box-shadow: 0 0 10px #464646b3;
-}
-
-input[type="number"] {
-    font-family: consolas;
-    font-size: 12px;
-    text-align: center;
-    display: flex;
-    background-color: #000011;
-    color: #ffffff;
-    border: none;
-    border-radius: 3px;
-    width: 25px;
     padding: 0;
     margin: auto 0 auto 0;
     box-shadow: 0 0 10px #464646b3;
@@ -430,4 +463,62 @@ input[type="number"] {
 
 .boton-alerta-vacio:hover{
     box-shadow: 0 0 5px #ffee00fa;
+}
+
+.alerta-multi {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    transform: translatey(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease
+}
+
+.alerta-multi.mostrar{
+    opacity: 1;
+    transform: translatey(0);
+    pointer-events: auto;
+}
+
+.contenido-alerta-multi {
+    background-color:  #000011;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 25px #460000;
+    border: 2px solid #ff0000fa;
+}
+
+.texto-alerta-multi{
+    display: inline-block;
+    color: #ff0000fa;
+    margin: 18px 10px 20px 0;
+    font-size: 15px;
+    line-height: 2;
+}
+
+.boton-alerta-multi {
+    background-color: #ff0000fa;
+    color: #161616;
+    border: none;
+    padding: 5px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.boton-alerta-multi:hover{
+    background-color: #000000;
+    color: #ff0000;
+    box-shadow: 0 0 25px 4px #460000;
 }

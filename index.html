@@ -1584,22 +1584,16 @@
 
                 <div class="label-cantidad-multi">
 
-                    <label class="label-cantidad" id="3x3multibld-cantidad">00</label>
-                    <label class="label-cantidad" id="3x3multibld-cantidad">/</label>
-                    <label class="label-cantidad" id="3x3multibld-cantidad">00</label>
+                    <label class="label-cantidad1" id="label-cantidad1">00</label>
+                    <input class="input-cantidad1" id="input-cantidad1" 
+                    onkeypress="manejarenterMulti1(event, '3x3 Multi BLD', 'alerta-vacio')">
+                    <label class="label-cantidad" id="label-cantidad">/</label>
+                    <label class="label-cantidad2" id="label-cantidad2">00</label>
+                    <input class="input-cantidad2" id="input-cantidad2" onkeypress="manejarenterMulti2(event, '3x3 Multi BLD', 'alerta-vacio', 'alerta-multi')">
 
                 </div>
 
-                <div class="input-cantidad-multi">
-                    
-                    <input type="number" id="mod-3x3multibld-single" 
-                    onkeypress="manejarenterMulti(event, 'mod-3x3multibld-single', '3x3multibld-single', 'diferencia-single-3x3multibld','3x3 Multi BLD', 'alerta-vacio')">
-                    <label class="label-cantidad" id="3x3multibld-cantidad">/</label>
-                    <input type="number" id="mod-3x3multibld-single" onkeypress="manejarenterMulti(event, 'mod-3x3multibld-single', '3x3multibld-single', 'diferencia-single-3x3multibld','3x3 Multi BLD', 'alerta-vacio')">
-
-                </div>
-
-                <label class="label-diferencia" id="diferencia-single-3x3multibld">Porcentaje</label>
+                <label class="label-porcentaje" id="Porcentaje">Porcentaje</label>
 
             </div>
 
@@ -1610,9 +1604,10 @@
                 <label class="label-tipo" id="label-3x3multibld-single" for="input2">Tiempo</label>
                 <input 
                 type="text" 
-                id="mod-3x3multibld-single" 
-                onkeypress="manejarenterMulti(event, 'mod-3x3multibld-single', '3x3multibld-single', 'diferencia-single-3x3multibld','3x3 Multi BLD', 'alerta-vacio')">
-                <label class="label-tiempo-multi" id="3x3multibld-mo3">0,00</label>
+                class="input-cantidad3"
+                id="input-cantidad3" 
+                onkeypress="manejarenter(event, 'input-cantidad3', 'label-cantidad3', 'diferencia-single-3x3multibld','3x3 Multi BLD', 'alerta-vacio')">
+                <label class="label-tiempo-multi" id="label-cantidad3">0,00</label>
                 <label class="label-diferencia" id="diferencia-single-3x3multibld">Diferencia</label>
                 
             </div>
@@ -1756,11 +1751,6 @@
         </div>
         <label for=""></label>
 
-        <!-- Modal personalizado para alertas -->
-
-        
-
-
     </div>
 
     <!--Alertas Guardado-->
@@ -1848,8 +1838,23 @@
         </div>
     </div>
 
+    <div class="alerta-multi" id="alerta-multi">
+        <div class="contenido-alerta-multi" id="contenido-alerta-multi">
+            <h3 class="texto-alerta-multi"><strong style="font-size: 25px">¡Recuerda!</strong><br>
+                Para la categoría de Multi BLD<br>
+                <br>
+                Cantidad de cubos resueltos  --> <strong style="color: white"> 18 / 20 </strong> <--  Meta de cubos totales<br> 
+                <br>
+                La cantidad de Cubos Armados no puede ser mayor al número de Cubos que se Intentaron Armar.<br>
+                Intentalo Nuevamente.
+            </h3>
+            <br>
+            <button class="boton-alerta-multi" onclick="closeCustomAlert('alerta-multi')">Aceptar</button>
+        </div>
+    </div>
+
     <div class="alerta-vacio" id="alerta-vacio">
-        <h3 class="texto-alerta-vacio" id="texto-alerta-vacio">Espacio vacio, Ingresa algun valor valido.</h3>
+        <h3 class="texto-alerta-vacio" id="texto-alerta-vacio">Espacio vacio, Ingresa un valor valido.</h3>
         <button class="boton-alerta-vacio" onclick="closeCustomAlert('alerta-vacio')">X</button>
     </div>
         
