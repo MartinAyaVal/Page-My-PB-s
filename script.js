@@ -271,7 +271,8 @@ function mostrarmenu(sectionId){
         });
         
         section.querySelector('.boton-todos').style.display = 'inline-block';
-
+        section.style.boxShadow = '0 8px 30px #464646b3';
+        section.style.transform = 'translateY(-5px)'
 
         
         if (modificarBtn) {
@@ -297,6 +298,9 @@ function mostrarmenu(sectionId){
         inputs.forEach(input => {
             input.style.display = 'none';
         });
+
+        section.style.boxShadow = 'none';
+        section.style.transform = 'translateY(5px)'
         
         section.querySelector('.boton-todos').style.display = 'none';
 
@@ -324,7 +328,9 @@ function mostrarmenuMulti(sectionId){
         input1.style.display = 'inline-block';
         input1.value = label1.textContent;
         input1.select();
-        
+
+        section.style.boxShadow = '0 8px 30px #464646b3';
+        section.style.transform = 'translateY(-5px)'
         
         if (modificarBtn) {
             modificarBtn.textContent = 'Cancelar';
@@ -346,6 +352,8 @@ function mostrarmenuMulti(sectionId){
         });
 
         section.querySelector('.boton-guardar').style.display = 'none';
+        section.style.boxShadow = 'none';
+        section.style.transform = 'translateY(0)'
         
         if (modificarBtn) {
             modificarBtn.textContent = 'Modificar tiempo';
@@ -575,6 +583,33 @@ function guardar(sectionId, alertaId, textoAlertaId) {
     section.querySelector('.label-tiempo').style.display = 'inline-block';
 
     mostrarAlertaGuardar(alertaId, textoAlertaId);
+}
+
+
+function guardarMulti(sectionId, alertaId, textoAlertaId) {
+
+    const section = document.getElementById(sectionId)        
+    const inputs = section.querySelectorAll('input');
+    const labels = section.querySelectorAll('label');
+    
+    labels.forEach(label => {
+        label.style.display = 'flex';
+    });
+
+    inputs.forEach(input => {
+        input.style.display = 'none';
+    });
+
+    section.querySelector('.boton-guardar').style.display = 'none';
+        
+    if (modificarBtn) {
+        modificarBtn.textContent = 'Modificar tiempo';
+        modificarBtn.style.backgroundColor = '#000011';
+        modificarBtn.style.boxShadow = '0 0 10px #464646b3';
+    }
+
+    mostrarAlertaGuardar(alertaId, textoAlertaId);
+
 }
 
 function menucategorias(categoriaid) {
