@@ -8,6 +8,57 @@
 </head>
 <body id="body">
 
+    <header class="header-edicion">
+        <div class="container-header-edicion" id="container-header-edicion">
+            
+            <button class="cerrar-edicion" id="cerrar-edicion">X</button>
+            <div class="titulo-edicion">
+                <h1 class="titulo-edicion">Edición de Colores</h1>
+            </div>
+            <nav class="menu-edicion">
+
+                <div>
+                    <label for="input-fuenteColor">Fuente</label>  
+                    <br>
+                    <label class="input-color">
+                        <input id="input-fuenteColor" class="input-color" type="color">
+                    </label>
+                    <button class="boton-edicion" id="applyColorfuente">✔</button>
+                </div>
+                
+                <div>
+                    <label for="input-bodyColor">Fondo Principal</label>
+                    <br>
+                    <label class="input-color">
+                        <input id="input-bodyColor" class="input-color" type="color">
+                    </label>
+                    <button class="boton-edicion" id="applyColorbody">✔</button>
+                </div>
+
+                <div>
+                    <label for="input-sectionsColor">Fondo Categorias</label>
+                    <br>
+                    <label class="input-color">
+                        <input id="input-sectionsColor" class="input-color" type="color">
+                    </label>
+                    <button class="boton-edicion" id="applyColorsections">✔</button>
+                </div>
+
+                <div>
+                    <label for="input-botonmodColor">Botones Modificar Tiempo</label>
+                    <br>
+                    <label class="input-color">
+                        <input id="input-botonmodColor" class="input-color" type="color">
+                    </label>
+                    <button class="boton-edicion" id="applyColorbotonmod">✔</button>
+                </div>
+
+            </nav>
+        </div>
+    </header>
+
+    <button class="logo-editar" id="logo-editar">Editar</button>
+
     <h1>Personal Records</h1>
 
     <!--Seccione Categorias-->
@@ -1857,46 +1908,6 @@
         <h3 class="texto-alerta-vacio" id="texto-alerta-vacio">Espacio vacio, Ingresa un valor valido.</h3>+
         <button class="boton-alerta-vacio" onclick="closeCustomAlert('alerta-vacio')">X</button>
     </div>
-
-    <div id="panel" class="panel-edicion">
-
-        <h1 class="titulo-edicion">Edición de Colores</h1>
-
-        <br>
-
-        <label for="input-fuenteColor">Color de Fuente</label>  
-        <label class="input-color">
-            <input id="input-fuenteColor" class="input-color" type="color">
-        </label>
-        <button class="boton-edicion" id="applyColorfuente">✔</button>
-
-        <br>
-
-        <label for="input-bodyColor">Color de fondo</label>
-        <label class="input-color">
-            <input id="input-bodyColor" class="input-color" type="color">
-        </label>
-        <button class="boton-edicion" id="applyColorbody">✔</button>
-
-        <br>
-
-        <label for="input-sectionsColor">Color de fondo Categorias</label>
-        <label class="input-color">
-            <input id="input-sectionsColor" class="input-color" type="color">
-        </label>
-        <button class="boton-edicion" id="applyColorsections">✔</button>
-
-        <br>
-
-        <label for="input-botonmodColor">Color de Boton Modificar Tiempo</label>
-        <label class="input-color">
-            <input id="input-botonmodColor" class="input-color" type="color">
-        </label>
-        <button class="boton-edicion" id="applyColorbotonmod">✔</button>
-
-    </div>
-
-    
         
     <script src="script.js"></script>
 </body>

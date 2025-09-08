@@ -660,7 +660,11 @@ function modcategoria(categoriaid, botonId, estadoid) {
 }
 
 document.getElementById('applyColorbody').addEventListener('click', () => {
+
+    const barra = document.getElementById('container-header-edicion');
     const color = document.getElementById('input-bodyColor').value;
+
+    barra.style.backgroundColor = color;
     document.body.style.backgroundColor = color;
 });
 
@@ -726,3 +730,24 @@ document.getElementById('applyColorfuente').addEventListener('click', () => {
     document.body.style.color = color;
 
 });
+
+
+document.getElementById('logo-editar').addEventListener('click', () => {
+
+    const barra = document.getElementById('container-header-edicion');
+
+    barra.style.display = 'block';
+
+});
+
+document.getElementById('cerrar-edicion').addEventListener('click', () => {
+
+    const barra = document.getElementById('container-header-edicion');
+
+    barra.style.display = 'none';
+    
+});
+
+
+
+
