@@ -1,17 +1,21 @@
 h1 {
     font-size: 30px;
     text-align: center;
-    margin-bottom: 30px;
+    margin-top: 40px;
+    margin-bottom: 15px;
 }
 
 body{
     background-color:  #000011;
-    color: #ffffff;
-    margin: 0;
-    padding: 20px;
+    color: white;
+    transition: all 0.3s ease;
+    transform: translateY(0);
 }
 
 .secciones {
+    color: #ffffff;
+    margin: 0;
+    padding: 20px;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -20,7 +24,7 @@ body{
     border-color: #ffffff00;
 }
 
-section {
+.section {
     margin: 0;
     height: 450px;
     width: 360px;
@@ -515,4 +519,56 @@ input[type="text"] {
     background-color: #000000;
     color: #ff0000;
     box-shadow: 0 0 25px 4px #460000;
+}
+
+.titulo-multi{
+    margin-top: 120px;
+}
+
+.panel{
+    height: 100%; /* ocupa toda la altura */
+    width: 0; /* empieza cerrado */
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #111; /* color de fondo */
+    overflow-x: hidden;
+    transition: 0.3s; /* animación suave */
+    padding-top: 60px;
+    z-index: 1000;
+}
+
+.titulo-edicion {
+    
+}
+
+.panel-edicion{
+    height: 100%; /* ocupa toda la altura */
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #111; /* color de fondo */
+    overflow-x: hidden;
+    transition: 0.3s; /* animación suave */
+    padding-top: 60px;
+    z-index: 1000;
+}
+
+.input-color{
+    border-radius: 50%;
+    border-color: transparent;
+    width: 25px;
+    height: 25px;
+    padding: 0;
+}
+
+.boton-edicion{
+    text-align: center;
+    color: #000000;
+    background-color: #00ff0d;
+    box-shadow: 0 0 10px rgb(17, 255, 0);
+    border: none;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
 }

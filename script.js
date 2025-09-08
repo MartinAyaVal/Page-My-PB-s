@@ -658,3 +658,71 @@ function modcategoria(categoriaid, botonId, estadoid) {
         boton.style.boxShadow = '0 0 10px #004603';
     }
 }
+
+document.getElementById('applyColorbody').addEventListener('click', () => {
+    const color = document.getElementById('input-bodyColor').value;
+    document.body.style.backgroundColor = color;
+});
+
+document.getElementById('applyColorsections').addEventListener('click', () => {
+
+    const section = document.getElementById('secciones')
+    const sections = section.querySelectorAll('.section')
+    const botonmodificar = section.querySelectorAll('.boton-modificar')
+
+    const estados = document.getElementById('menu-categorias')
+    const botonestado = estados.querySelectorAll('.categoria')
+
+    const botoncategoria = document.getElementById('boton-categorias')
+
+    const color = document.getElementById('input-sectionsColor').value;
+    
+    sections.forEach(sec => {
+        sec.style.backgroundColor = color;
+    });
+
+    botonestado.forEach(estado => {
+        estado.style.backgroundColor = color;
+    });
+
+    botonmodificar.forEach(botonmod => {
+        botonmod.style.boxShadow = color;
+    });
+
+    botoncategoria.style.backgroundColor = color;
+});
+
+document.getElementById('applyColorbotonmod').addEventListener('click', () => {
+
+    const section = document.getElementById('secciones')
+    const botonmodificar = section.querySelectorAll('.boton-modificar')
+
+    const color = document.getElementById('input-botonmodColor').value;
+
+    botonmodificar.forEach(botonmod => {
+        botonmod.style.backgroundColor = color;
+    });
+    
+});
+
+document.getElementById('applyColorfuente').addEventListener('click', () => {
+    
+    const section = document.getElementById('secciones')
+    const labels = section.querySelectorAll('.label-tipo')
+    const botonmod = section.querySelectorAll('.boton-modificar')
+
+    const color = document.getElementById('input-fuenteColor').value;
+
+    labels.forEach(label => {
+        label.style.color = color;
+    });
+
+    botonmod.forEach(boton => {
+        boton.style.color = color;
+    });
+
+    section.style.color = color;
+    
+    document.body.style.color = color;
+
+});
