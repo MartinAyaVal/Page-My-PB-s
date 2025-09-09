@@ -714,6 +714,7 @@ document.getElementById('applyColorfuente').addEventListener('click', () => {
     const section = document.getElementById('secciones')
     const labels = section.querySelectorAll('.label-tipo')
     const botonmod = section.querySelectorAll('.boton-modificar')
+    const botonestado = document.getElementById('boton-categorias')
 
     const color = document.getElementById('input-fuenteColor').value;
 
@@ -726,17 +727,18 @@ document.getElementById('applyColorfuente').addEventListener('click', () => {
     });
 
     section.style.color = color;
+
+    botonestado.style.color = color;
     
     document.body.style.color = color;
 
 });
 
-
 document.getElementById('logo-editar').addEventListener('click', () => {
 
     const barra = document.getElementById('container-header-edicion');
 
-    barra.style.display = 'block';
+    barra.classList.add('mostrar');
 
 });
 
@@ -744,8 +746,31 @@ document.getElementById('cerrar-edicion').addEventListener('click', () => {
 
     const barra = document.getElementById('container-header-edicion');
 
-    barra.style.display = 'none';
+    barra.classList.remove('mostrar');
     
+});
+
+document.getElementById('applyColorsombras').addEventListener('click', () => {
+
+    const section = document.getElementById('secciones')
+    const sections = section.querySelectorAll('.section')
+    const botonmodificar = section.querySelectorAll('.boton-modificar')
+    const botonestado = document.getElementById('boton-categorias')
+    const menucolores = document.getElementById('container-header-edicion')
+
+    const color = document.getElementById('input-sombrasColor').value;
+    
+    sections.forEach(sec => {
+        sec.style.boxShadow = `0 0 10px ${color}`;
+    });
+
+    botonmodificar.forEach(botonmod => {
+        botonmod.style.boxShadow = `0 0 10px ${color}`;
+    });
+
+    botonestado.style.boxShadow = `0 0 10px ${color}`;
+
+    menucolores.style.boxShadow = `0 0 10px ${color}`;
 });
 
 

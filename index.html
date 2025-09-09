@@ -8,6 +8,7 @@
 </head>
 <body id="body">
 
+    <!--Menú edicion de colores-->
     <header class="header-edicion">
         <div class="container-header-edicion" id="container-header-edicion">
             
@@ -53,11 +54,20 @@
                     <button class="boton-edicion" id="applyColorbotonmod">✔</button>
                 </div>
 
+                <div>
+                    <label for="input-sombrasColor">Sombras</label>
+                    <br>
+                    <label class="input-color">
+                        <input id="input-sombrasColor" class="input-color" type="color">
+                    </label>
+                    <button class="boton-edicion" id="applyColorsombras">✔</button>
+                </div>
+
             </nav>
         </div>
     </header>
 
-    <button class="logo-editar" id="logo-editar">Editar</button>
+    <button class="logo-editar" id="logo-editar"><img src="images/configuracion.png" alt=""></button>
 
     <h1>Personal Records</h1>
 
@@ -1905,7 +1915,7 @@
     </div>
 
     <div class="alerta-vacio" id="alerta-vacio">
-        <h3 class="texto-alerta-vacio" id="texto-alerta-vacio">Espacio vacio, Ingresa un valor valido.</h3>+
+        <h3 class="texto-alerta-vacio" id="texto-alerta-vacio">Espacio vacio, Ingresa un valor valido.</h3>
         <button class="boton-alerta-vacio" onclick="closeCustomAlert('alerta-vacio')">X</button>
     </div>
         

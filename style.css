@@ -535,14 +535,37 @@ input[type="text"] {
     top: 0px;
     width: 250px;
     height: 100%;
-    display: none;
     position: fixed;
     z-index: 10001;
     background-color: #000011;
     box-shadow: 0 0 10px #464646b3;
     text-align: center;
+    
+    opacity: 0;
+    transform: translatex(-20px);
+    pointer-events: none;
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.container-header-edicion.mostrar{
     opacity: 1;
-    transition: opacity 0.5s ease, transform 0.5s ease
+    transform: translatey(0);
+    pointer-events: auto;
+}
+
+.logo-editar{
+    background: none;
+    position: absolute;
+    border: none;
+    top: 2%;
+    left: 0.75%;
+    width: 20px;
+    padding: 0;
+    cursor: pointer;
+}
+
+.logo-editar img{
+    width: 30px;
 }
 
 .cerrar-edicion{
@@ -552,6 +575,7 @@ input[type="text"] {
     margin-top: 3%;
     margin-bottom: 0;
     margin-left: 90%;
+    cursor: pointer;
 }
 
 .menu-edicion div{
